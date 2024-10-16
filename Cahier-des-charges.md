@@ -1,5 +1,3 @@
-# Cahier des charges
-
 ## Présentation
 ### Client - Antoine Stationneur
 ### Projet - Résumé et objectifs
