@@ -10,7 +10,7 @@ M. Antoine Stationneur est le propriétaire d'un parking à plusieurs étages si
 
 ## 2. Présentation du projet
 
-Mr Stationneur souhaite mettre en place un système de gestion de parking simple, efficace et localisé, qui fonctionnerait depuis un ordinateur situé dans sa cabine sans besoin d'internet. Ce système devra gérer l’occupation des places, enregistrer les entrées et sorties des véhicules, permettre une gestion fluide des paiements et offrir un suivi des statistiques de fréquentation et des rentrées d'argent.
+M. Stationneur souhaite mettre en place un système de gestion de parking simple, efficace et localisé, qui fonctionnerait depuis un ordinateur situé dans sa cabine sans besoin d'internet. Ce système devra gérer l’occupation des places, enregistrer les entrées et sorties des véhicules, permettre une gestion fluide des paiements et offrir un suivi des statistiques de fréquentation et des rentrées d'argent.
 
 ## 3. Objectifs du projet
 
@@ -18,9 +18,9 @@ L'objectif principal est de faciliter et automatiser la gestion du parking tout 
 
 ## 4. Parties prenantes
 
-- Client : Mr Antoine Stationneur
+- Client : M. Antoine Stationneur
 - Prestataires : STAS Justin - VANDERMEULEN Arnaud - YANDO FOTSO Nöel Junior
-- Utilisateurs : Mr Stationneur (gérant) ainsi que ses deux employés
+- Utilisateurs : M. Stationneur (gérant) ainsi que ses deux employés
 
 ## 5. Fonctionnalités
 
@@ -140,7 +140,7 @@ Le budget est compris entre 15.000 et 20.000€ pour l'intégralité du projet, 
 
 ## 9. Planification
 
-Le projet sera géré en étroite collaboration avec Mr Stationneur, avec des phases de validation à chaque étape clé du développement. Des livrables seront fournis toutes les deux semaines, avec des tests sur place pour vérifier la conformité du système avec les besoins réels du parking.
+Le projet sera géré en étroite collaboration avec M. Stationneur, avec des phases de validation à chaque étape clé du développement. Des livrables seront fournis toutes les deux semaines, avec des tests sur place pour vérifier la conformité du système avec les besoins réels du parking.
 
 ## 10. Minimum Viable Product
 
