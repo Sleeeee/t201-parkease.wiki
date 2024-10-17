@@ -1,5 +1,7 @@
 Cahier des charges pour un système de gestion de parking
+
 M. Antoine Stationneur
+
 Date : 17/10/2024
 
 ## 1. Présentation du client 
@@ -114,14 +116,33 @@ l'interface utilisateur doit être simple à prendre en main, avec un design ép
 
 ## 7. Contraintes
 
-- Le système doit être développé en Python pour être compatible avec les connaissances techniques de M. Stationneur qui a appris quelques bases de ce langage lors d'un atelier de formation.
-- Le système doit être entièrement local et ne pas nécessiter d'accès à internet ni de matériel additionnel (caméras, lecteurs de badges, etc.).
+### Un seul ordinateur
 
-## 8. Planification
+Le logiciel doit être effectif avec une et une seule machine. Cela simplifie les questions de gestion étant donné que tout serait centralisé sur l'unique ordinateur de l'entreprise. Tout autre matériel (imprimantes, caméras, ...) n'est pas pertinent dans le cadre de cette solution.
+
+### Complètement hors ligne
+
+En absence de connexion Internet dans la cabine du parking, il est donc nécessaire que le programme fonctionne entièrement en offline.
+
+Cela inclut de ce fait un stockage local de toutes les données utiles au bon fonctionnement de l'application.
+
+### Enregistrements manuels
+
+Chaque entrée ou sortie devra être effectuée manuellement par un employé. L'entreprise est habituée à cette solution manuelle simple et sans panne.
+
+### Simplicité
+
+La prise en main doit être rapide, de manière à être rapidement intégré au rythme de travail des employés qui ne sont pas formés à l'informatique complexe.
+
+## 8. Budget
+
+Le budget est compris entre 15.000 et 20.000€ pour l'intégralité du projet, ce qui comprend le développement, la formation et la maintenance initiale. A raison de 100€/h TVAC, cela équivaut à 150-200 heures de travail.
+
+## 9. Planification
 
 Le projet sera géré en étroite collaboration avec Mr Stationneur, avec des phases de validation à chaque étape clé du développement. Des livrables seront fournis toutes les deux semaines, avec des tests sur place pour vérifier la conformité du système avec les besoins réels du parking.
 
-## 9. Minimum Viable Product
+## 10. Minimum Viable Product
 
 La première version du produit permettra simplement de suivre en temps réel l'occupation des places et d'enregistrer les entrées et sorties des véhicules. Ce Minimum Viable Product (MVP) permettra déjà à M. Stationneur de simplifier la gestion quotidienne de son parking.
 
