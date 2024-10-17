@@ -99,6 +99,7 @@ la protection des données des utilisateurs du parking est essentielle. Les info
 ### Ergonomie :
 l'interface utilisateur doit être simple à prendre en main, avec un design épuré et facile d'accès pour M. Stationneur qui n'est pas très à l'aise avec les outils informatiques avancés.
 
+
 ## 7. Contraintes
 
 - Le système doit être développé en Python pour être compatible avec les connaissances techniques de M. Stationneur qui a appris quelques bases de ce langage lors d'un atelier de formation.
