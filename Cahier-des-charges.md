@@ -69,20 +69,28 @@ Priorité : Haute
 
 Utilisateurs : Gérant (analyse) / Employés (consultation)
 
+Des statistiques du nombre de véhicules / de la somme d'argent perçue doivent être générés de manière quotidienne/mensuelle. Cela permettrait entre autre d'approfondir l'aperçu des heures de pointe, des périodes de haute/basse fréquentation, afin de pouvoir adapter au mieux la gestion du parking.
+
+### Sécurité et gestion des abonnés :
+Priorité : Moyenne
+
+Utilisateurs : Gérant (gestion des abonnés) / Employés (consultation)
+
+Le parking a un système d'abonnement, qui offre des avantages aux membres qui y souscrivent. Le logiciel doit stocker toutes les informations nécessaires pour pouvoir gérer ces abonnements, et ainsi annuler le fait de devoir consulter un registre, résultant en un gain de temps et de fiabilité.
+
 ### Réductions pour abonnés réguliers : 
 Priorité : Moyenne
 
 Utilisateurs : Employés
+
+Le logiciel doit automatiquement se charger d'aller vérifier si les plaques encodées possèdent un abonnement, et y appliquer une réduction de 20%. Cette fonctionnalité a une optique de cohérence pour éviter que le programme ne fasse qu'une partie du travail et qu'il reste des manipulations manuelles.
 
 ### Réservation de places pour les abonnés :
 Priorité : Moyenne
 
 Utilisateurs : Employés
 
-### Sécurité et gestion des abonnés :
-Priorité : Moyenne
-
-Utilisateurs : Gérant (gestion des abonnés) / Employés (consultation)
+Les employés doivent pouvoir réserver des places pour des abonnés à leur demande. Le fait de centraliser ces données permet d'éviter les erreurs de communication entre les différents acteurs de la gestion du parking.
 
 ## 6. Exigences non fonctionnelles
 
@@ -105,4 +113,4 @@ Le projet sera géré en étroite collaboration avec Mr Stationneur, avec des ph
 La première version du produit permettra simplement de suivre en temps réel l'occupation des places et d'enregistrer les entrées et sorties des véhicules. Ce Minimum Viable Product (MVP) permettra déjà à M. Stationneur de simplifier la gestion quotidienne de son parking.
 
 ***
-Version actualisée du chatbot d'Antoine : https://chatgpt.com/share/670fd334-b824-8003-be09-198b6667f278 (je n'ai pas changée par que le lien que je genère comme celui ci bug lorsque je l'ouvre. il faudra qu'on en parle avec le prof)
+Version actualisée du chatbot d'Antoine : https://chatgpt.com/share/670fd334-b824-8003-be09-198b6667f278
