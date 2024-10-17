@@ -96,17 +96,30 @@ Les employés doivent pouvoir réserver des places pour des abonnés à leur dem
 
 ## 6. Exigences non fonctionnelles
 
-## Simplicité et facilité d'utilisation :
+### Simplicité et facilité d'utilisation :
 
-Exigence : Le logiciel doit être conçu de manière ergonomique afin de permettre aux utilisateurs non-habitués aux outils informatiques, à l'utiliser sans problème. Un système de menu et de formulaires simples serait suffisant.
+Exigence : Le logiciel doit être conçu de manière ergonomique afin de permettre aux utilisateurs non-habitués aux outils informatiques, à l'utiliser sans problème. Un système de menu et de formulaires simples serait suffisant. une interface simpliste faciliterait l'organisation du parking lorsque celui ci est très fréquenté.
 
-Contexte : une interface simpliste faciliterait l'organisation du parking lorsque celui ci est très fréquenté.
+### Interface réactive : 
 
-## Interface réactive : 
+Exigence : Le logiciel doit être rapide et réactif. Chaque fonctionnalité, comme un enregistrement ou un calcul de payement doit être quasi instantané car le staff du parking ne peut pas se permettre de perdre du temps avec le logiciel surtout quand des clients attendent.
 
-Exigence : Le logiciel doit être rapide et réactif. Chaque fonctionnalité, comme un enregistrement ou un calcul de payement doit être quasi instantané.
+### Robustesse et fiabilité : 
 
-Contexte : 
+Exigence : Le logiciel doit être stable et de grande fiabilité pour qu'aucune perte de données ne se produise que ce soit en cas de panne ou d'erreur humaine. Sans logiciel de support, la gestion du parking finirait à l'arrêt et ce serait inacceptable.
+
+###  Fonctionnement hors-ligne : 
+
+Exigence : Le logiciel doit pouvoir fonctionner complètement sans connexion internet, et toutes les données doivent être stockées localement.
+Aucun accès internet n'est disponible dans le lieu de déploiement et le gérant ne veut pas dépendre d'un service en ligne pour garantir la gestion du parking.
+
+### Sécurité des données : 
+
+Exigence : Les données (entrées/sorties, paiements, abonnés) doivent être protégées pour éviter toute perte ou utilisation malveillante. L'utilisateur doit pouvoir sauvegarder les données.
+
+### Maintenance et support technique : 
+
+Exigence : 
 
 ### Sécurité : 
 la protection des données des utilisateurs du parking est essentielle. Les informations liées aux véhicules (plaque d'immatriculation, temps de stationnement, paiement) doivent être sécurisées.
