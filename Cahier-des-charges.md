@@ -94,6 +94,17 @@ Les employés doivent pouvoir réserver des places pour des abonnés à leur dem
 
 ## 6. Exigences non fonctionnelles
 
+## Simplicité et facilité d'utilisation :
+
+Exigence : Le logiciel doit être conçu de manière ergonomique afin de permettre aux utilisateurs non-habitués aux outils informatiques, à l'utiliser sans problème. Un système de menu et de formulaires simples serait suffisant.
+
+Contexte : une interface simpliste faciliterait l'organisation du parking lorsque celui ci est très fréquenté.
+
+## Interface réactive : 
+
+Exigence : Le logiciel doit être rapide et réactif. Chaque fonctionnalité, comme un enregistrement ou un calcul de payement doit être quasi instantané.
+
+Contexte : 
 
 ### Sécurité : 
 la protection des données des utilisateurs du parking est essentielle. Les informations liées aux véhicules (plaque d'immatriculation, temps de stationnement, paiement) doivent être sécurisées.
