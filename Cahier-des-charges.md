@@ -5,20 +5,19 @@ Date : 17/10/2024
 ## 1. Présentation du client 
 
 M. Antoine Stationneur est le propriétaire d'un parking à plusieurs étages situé au cœur de la ville de Stationville. Depuis plusieurs années, il gère seul toutes les opérations, de la surveillance des places disponibles à la gestion des paiements, en passant par le suivi des entrées et sorties des véhicules.
-
-Antoine se souvient d’un jour où toutes les places étaient pleines, et deux voitures attendaient à l’entrée sans pouvoir entrer. Il a dû manuellement vérifier les places et diriger les conducteurs vers celles qui s'étaient libérées sans qu'il ne s'en rende compte immédiatement. Ce genre de situation lui a fait réaliser l'importance d'un système automatisé.
+Suite à des problèmes logistiques, il commence à réaliser que son système pourrait être optimisé, et souhaiterait adopter une solution logicielle pour améliorer la gestion de son parking.
 
 ## 2. Présentation du projet
-M. Stationneur souhaite mettre en place un système de gestion de parking simple, efficace et localisé, qui fonctionne depuis un ordinateur situé dans sa cabine sans besoin d'internet. Ce système devra gérer l’occupation des places, enregistrer les entrées et sorties des véhicules, permettre une gestion fluide des paiements et offrir un suivi des statistiques de fréquentation.
+Mr Stationneur souhaite mettre en place un système de gestion de parking simple, efficace et localisé, qui fonctionne depuis un ordinateur situé dans sa cabine sans besoin d'internet. Ce système devra gérer l’occupation des places, enregistrer les entrées et sorties des véhicules, permettre une gestion fluide des paiements et offrir un suivi des statistiques de fréquentation.
 
 ## 3. Objectifs du projet
 
-L'objectif principal est de faciliter et automatiser la gestion du parking tout en restant totalement autonome. Antoine en a assez de jongler entre des carnets de notes pour garder une trace des paiements ou de compter manuellement les véhicules à chaque étage. Il cherche à gagner du temps et à éviter les erreurs humaines, tout en maintenant une sécurité de haut niveau pour les utilisateurs du parking.
+L'objectif principal est de faciliter et automatiser la gestion du parking tout en restant totalement autonome. Cette solution apporterait des avantages en termes de centralisation (plus besoin de multiples carnets pour les paiements), de stabilité et rigueur (suppression de l'erreur humaine), ainsi que de sécurité pour les utilisateurs du parking.
 
 ## 4. Parties prenantes
 - Client : Mr Antoine Stationneur
 - Prestataires : STAS Justin - VANDERMEULEN Arnaud - YANDO FOTSO Nöel Junior
-- Utilisateurs : 
+- Utilisateurs : Mr Stationneur ainsi que ses deux employés
 
 ## 5. Cible / Utilisateurs
 Le système est destiné uniquement à M. Stationneur qui l’utilisera depuis son ordinateur dans la cabine de gestion du parking.
