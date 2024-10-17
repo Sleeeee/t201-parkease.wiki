@@ -94,6 +94,7 @@ Les employés doivent pouvoir réserver des places pour des abonnés à leur dem
 
 ## 6. Exigences non fonctionnelles
 
+
 ### Sécurité : 
 la protection des données des utilisateurs du parking est essentielle. Les informations liées aux véhicules (plaque d'immatriculation, temps de stationnement, paiement) doivent être sécurisées.
 ### Ergonomie :
