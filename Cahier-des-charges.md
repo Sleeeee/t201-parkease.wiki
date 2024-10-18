@@ -45,6 +45,8 @@ Utilisateurs : Employés / Gérant (vérification en fin de journée)
 
 Un module de gestion des paiements permettant aux employés d’enregistrer les transactions liées aux stationnements de manière fiable, et ainsi d'éviter tout désagrément causé par une perte de ticket par exemple, mais également de pouvoir plus aisément visualiser les rentrées d'argent.
 
+Remarque : Le logiciel n'est pas destiné à effectuer les transactions, mais bien à encoder manuellement les paiements une fois effectués et validés par les employés.
+
 ### Alertes et notifications : 
 Priorité : Très haute
 
@@ -96,56 +98,50 @@ Les employés doivent pouvoir réserver des places pour des abonnés à leur dem
 
 ## 6. Exigences non fonctionnelles
 
-### Simplicité et facilité d'utilisation :
-
-Exigence : Le logiciel doit être conçu de manière ergonomique afin de permettre aux utilisateurs non-habitués aux outils informatiques, à l'utiliser sans problème. Un système de menu et de formulaires simples serait suffisant. une interface simpliste faciliterait l'organisation du parking lorsque celui ci est très fréquenté.
-
-### Interface réactive : 
-
-Exigence : Le logiciel doit être rapide et réactif. Chaque fonctionnalité, comme un enregistrement ou un calcul de payement doit être quasi instantané car le staff du parking ne peut pas se permettre de perdre du temps avec le logiciel surtout quand des clients attendent.
-
-### Robustesse et fiabilité : 
-
-Exigence : Le logiciel doit être stable et de grande fiabilité pour qu'aucune perte de données ne se produise que ce soit en cas de panne ou d'erreur humaine. Sans logiciel de support, la gestion du parking finirait à l'arrêt et ce serait inacceptable.
-
-###  Fonctionnement hors-ligne : 
-
-Exigence : Le logiciel doit pouvoir fonctionner complètement sans connexion internet, et toutes les données doivent être stockées localement.
-Aucun accès internet n'est disponible dans le lieu de déploiement et le gérant ne veut pas dépendre d'un service en ligne pour garantir la gestion du parking.
-
-### Sécurité des données : 
-
-Exigence : Les données (entrées/sorties, paiements, abonnés) doivent être protégées pour éviter toute perte ou utilisation malveillante. L'utilisateur doit pouvoir sauvegarder les données.
-
-### Maintenance et support technique : 
-
-Exigence : 
-
-### Sécurité : 
-la protection des données des utilisateurs du parking est essentielle. Les informations liées aux véhicules (plaque d'immatriculation, temps de stationnement, paiement) doivent être sécurisées.
-### Ergonomie :
-l'interface utilisateur doit être simple à prendre en main, avec un design épuré et facile d'accès pour M. Stationneur qui n'est pas très à l'aise avec les outils informatiques avancés.
-
-
-## 7. Contraintes
-
-### Un seul ordinateur
+### Performances sur un seul ordinateur
 
 Le logiciel doit être effectif avec une et une seule machine. Cela simplifie les questions de gestion étant donné que tout serait centralisé sur l'unique ordinateur de l'entreprise. Tout autre matériel (imprimantes, caméras, ...) n'est pas pertinent dans le cadre de cette solution.
 
-### Complètement hors ligne
+L'ordinateur ayant des performances standard, il est nécessaire que le logiciel soit optimisé et ne soit pas trop gourmand en ressources.
 
-En absence de connexion Internet dans la cabine du parking, il est donc nécessaire que le programme fonctionne entièrement en offline.
+###  Fonctionnement hors-ligne : 
 
-Cela inclut de ce fait un stockage local de toutes les données utiles au bon fonctionnement de l'application.
+Le logiciel doit pouvoir fonctionner complètement sans connexion internet, et toutes les données doivent être stockées localement.
+Aucun accès internet n'est disponible dans le lieu de déploiement et le gérant ne veut pas dépendre d'un service en ligne pour garantir la gestion du parking.
 
 ### Enregistrements manuels
 
 Chaque entrée ou sortie devra être effectuée manuellement par un employé. L'entreprise est habituée à cette solution manuelle simple et sans panne.
 
-### Simplicité
+### Ergonomie :
 
-La prise en main doit être rapide, de manière à être rapidement intégré au rythme de travail des employés qui ne sont pas formés à l'informatique complexe.
+L'ergonomie de la solution est primordiale afin de permettre aux utilisateurs non-habitués aux outils informatiques, à l'utiliser sans problème. Un système de menu et de formulaires simples serait suffisant. Une interface épurée faciliterait l'organisation du parking lorsque celui ci est très fréquenté.
+
+Il est également important de garder en tête que la formation du personnel doit être de courte durée afin de rendre cette solution efficace en peu de temps.
+
+### Interface réactive : 
+
+Le logiciel doit être rapide et réactif. Chaque fonctionnalité, comme un enregistrement ou un calcul de payement doit être quasi instantané car le staff du parking ne peut pas se permettre de perdre du temps avec le logiciel surtout quand des clients attendent.
+
+### Robustesse et fiabilité : 
+
+Le logiciel doit être stable et de grande fiabilité pour qu'aucune perte de données ne se produise que ce soit en cas de panne ou d'erreur humaine. Sans logiciel de support, la gestion du parking finirait à l'arrêt et ce serait inacceptable.
+
+### Sécurité des données : 
+
+Les données (entrées/sorties, paiements, abonnés) doivent être protégées pour éviter toute perte ou utilisation malveillante. L'utilisateur doit pouvoir sauvegarder les données.
+
+### Maintenance et support technique : 
+
+Le logiciel doit être simple à maintenir et ne pas nécessiter d'aide extérieure pour les mises à jour. Un support technique doit être disponible en cas de problème. Cela offrira une indépendance accrue au gestionnaire du parking.
+
+### Evolutivité
+
+Il doit être possible de rajouter des fonctionnalités ou d'adapter le logiciel sur la durée. Il est nécessaire que le programme puisse se développer plutôt que de repartir à zéro au fur et à mesure que le parking du client évolue.
+
+## 7. Contraintes
+
+Les données stockées doivent être conformes au RGPD, et doivent donc être sécurisées, consultables et effaçables à la demande du client. Une procédure de backup doit également être implémentée. M. Stationneur a spécifié qu'il n'avait aucune demande particulière en termes de langages de programmation.
 
 ## 8. Budget
 
@@ -153,7 +149,12 @@ Le budget est compris entre 15.000 et 20.000€ pour l'intégralité du projet, 
 
 ## 9. Planification
 
-Le projet sera géré en étroite collaboration avec M. Stationneur, avec des phases de validation à chaque étape clé du développement. Des livrables seront fournis toutes les deux semaines, avec des tests sur place pour vérifier la conformité du système avec les besoins réels du parking.
+Voici la temporalité idéale précisée par M. Stationneur :
+- Conception (1 mois)
+- Développement (2 à 3 mois)
+- Test et ajustements (1 mois)
+- Maintenance initiale (6 mois)
+Ce planning permettra au logiciel de répondre directement aux besoins des utilisateurs.
 
 ## 10. Minimum Viable Product
 
