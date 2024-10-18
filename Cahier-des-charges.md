@@ -14,13 +14,13 @@ M. Stationneur souhaite mettre en place un système de gestion de parking simple
 
 ## 3. Objectifs du projet
 
-L'objectif principal est de faciliter et automatiser la gestion du parking tout en restant totalement autonome. Cette solution apporterait des avantages en termes de simplicité (accès rapide aux ressources), de centralisation (plus besoin de multiples carnets pour les paiements), de stabilité et rigueur (suppression de l'erreur humaine), ainsi que de sécurité pour les utilisateurs du parking.
+L'objectif principal est de faciliter et réduire la charge manuelle de la gestion du parking grâce à une solution logicielle, tout en laissant un niveau de contrôle élevé aux utilisateurs. Cette solution apporterait des avantages en termes de simplicité (accès rapide aux ressources), de centralisation (plus besoin de multiples carnets pour les paiements), de stabilité et rigueur (suppression de l'erreur humaine), ainsi que de sécurité pour les utilisateurs du parking.
 
 ## 4. Parties prenantes
 
 - Client : M. Antoine Stationneur
 - Prestataires : STAS Justin - VANDERMEULEN Arnaud - YANDO FOTSO Nöel Junior (Groupe 2TM1-9)
-- Utilisateurs : M. Stationneur (gérant) ainsi que ses deux employés
+- Utilisateurs : M. Stationneur (gérant) ainsi que ses deux employés. Ces derniers possèdent des compétences de bureautique de base.
 
 ## 5. Fonctionnalités
 
