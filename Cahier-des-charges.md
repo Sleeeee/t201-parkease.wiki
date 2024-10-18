@@ -19,7 +19,7 @@ L'objectif principal est de faciliter et automatiser la gestion du parking tout 
 ## 4. Parties prenantes
 
 - Client : M. Antoine Stationneur
-- Prestataires : STAS Justin - VANDERMEULEN Arnaud - YANDO FOTSO Nöel Junior
+- Prestataires : STAS Justin - VANDERMEULEN Arnaud - YANDO FOTSO Nöel Junior (Groupe 2TM1-9)
 - Utilisateurs : M. Stationneur (gérant) ainsi que ses deux employés
 
 ## 5. Fonctionnalités
