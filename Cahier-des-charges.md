@@ -142,7 +142,21 @@ Il doit être possible de rajouter des fonctionnalités ou d'adapter le logiciel
 
 ## 7. Contraintes
 
-Les données stockées doivent être conformes au RGPD, et doivent donc être sécurisées, consultables et effaçables à la demande du client. Une procédure de backup doit également être implémentée. M. Stationneur a spécifié qu'il n'avait aucune demande particulière en termes de langages de programmation.
+### Charte graphique
+Voici les critères qui régissent les aspects visuels de l'interface
+- Ergonomie primordiale : tableau de bord centralisé, disposition claire, zones bien définies
+- Simplicité et lisibilité : fond clair, texte noir, police simple, couleurs vives pour les informations importantes
+- Couleurs selon l'état des places : vert pour les places libres, rouge pour les places occupées, orange pour les réservations
+- Icones : simples et intuitives, assez larges pour faciliter l'utilisation
+- Graphiques simples : pour les statistiques, privilégier les graphiques en bâtonnets plutôt que des visualisations complexes
+- Interactions et animations minimalistes : garder en tête que l'objectif est d'être rapide et fonctionnel
+- Responsive : adapté à un écran de PC standard
+
+### Stockage de données
+Les données stockées doivent être conformes au RGPD, et doivent donc être sécurisées, consultables et effaçables à la demande du client. Une procédure de backup doit également être implémentée.
+
+### Langage de programmation
+M. Stationneur a spécifié qu'il n'avait aucune demande particulière en termes de langages de programmation.
 
 ## 8. Budget
 
