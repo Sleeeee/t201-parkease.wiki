@@ -43,7 +43,7 @@ Priorité : Très haute
 
 Utilisateurs : Employés / Gérant (vérification en fin de journée)
 
-Un module de gestion des paiements permettant aux employés d’enregistrer les transactions liées aux stationnements de manière fiable, et ainsi d'éviter tout désagrément causé par une perte de ticket par exemple, mais également de pouvoir plus aisément visualiser les rentrées d'argent.
+Un module de gestion des paiements permettant aux employés d’enregistrer les transactions liées aux stationnements de manière fiable, et ainsi d'éviter tout désagrément causé par une perte de ticket par exemple, mais également de pouvoir plus aisément visualiser les rentrées d'argent. Ce module a pour objectif que, lorsqu'un véhicule souhaite quitter le parking, le temps de séjour et le montant correspondant soient affichés.
 
 Remarque : Le logiciel n'est pas destiné à effectuer les transactions, mais bien à encoder manuellement les paiements une fois effectués et validés par les employés.
 
@@ -52,14 +52,15 @@ Priorité : Très haute
 
 Utilisateurs : Employés / Gérant (en cas de problème)
 
-Le logiciel devrait alerter les responsables lorsque le parking est presque plein, ou si une anomalie se présente (une voiture qui reste trop longtemps par exemple), afin de détecter automatiquement les problèmes au lieu d'imposer des vérifications manuelles régulières.
+Le logiciel doit alerter les responsables lorsque le parking est presque plein, ou si une anomalie se présente (une voiture qui reste trop longtemps par exemple), afin de détecter automatiquement les problèmes au lieu d'imposer des vérifications manuelles régulières. Ces notifications prennent la forme d'une bannière (de couleur variable selon l'importance de l'anomalie) visible sur l'interface, de manière à capter l'attention.
 
 ### Journal d'activité et validation des données : 
 Priorité : Haute
 
 Utilisateurs : Gérant / Employés
 
-Il est important de pouvoir visualiser un historique des commandes et l'employé ayant entré chaque commande, ainsi qu'une demande de confirmation à l'entrée de chaque commande, afin d'ajouter un niveau de monitoring et de sécurité pour assurer la validité des données.
+Il est important de pouvoir visualiser un historique des commandes et l'employé ayant entré chaque commande, sous la forme d'un fichier de logs par exemple. De plus, une confirmation est demandé à l'utilisateur lors de chaque enregistrement (entrées/sorties/paiements).
+Ces mesures permettent d'ajouter un niveau de monitoring et de sécurité pour assurer la validité des données.
 
 ### Consultation de l'historique des déplacements :
 Priorité : Haute
@@ -73,28 +74,28 @@ Priorité : Haute
 
 Utilisateurs : Gérant (analyse) / Employés (consultation)
 
-Des statistiques du nombre de véhicules / de la somme d'argent perçue doivent être générés de manière quotidienne/mensuelle. Cela permettrait entre autre d'approfondir l'aperçu des heures de pointe, des périodes de haute/basse fréquentation, afin de pouvoir adapter au mieux la gestion du parking.
+Des statistiques du nombre de véhicules / de la somme d'argent perçue doivent être générées de manière quotidienne/mensuelle. Cela permettrait entre autre d'approfondir l'aperçu des heures de pointe, des périodes de haute/basse fréquentation, afin de pouvoir adapter au mieux la gestion du parking.
 
 ### Sécurité et gestion des abonnés :
 Priorité : Moyenne
 
 Utilisateurs : Gérant (gestion des abonnés) / Employés (consultation)
 
-Le parking a un système d'abonnement, qui offre des avantages aux membres qui y souscrivent. Le logiciel doit stocker toutes les informations nécessaires pour pouvoir gérer ces abonnements, et ainsi annuler le fait de devoir consulter un registre, résultant en un gain de temps et de fiabilité.
+Le parking a un système d'abonnement, qui offre des avantages aux membres qui y souscrivent. Le logiciel doit stocker toutes les informations nécessaires pour pouvoir gérer ces abonnements, et ainsi annuler le fait de devoir consulter un registre, résultant en un gain de temps et de fiabilité. Le gérant dispose d'une interface permettant de modifier la liste des abonnés (une personne : une voiture).
 
 ### Réductions pour abonnés réguliers : 
 Priorité : Moyenne
 
 Utilisateurs : Employés
 
-Le logiciel doit automatiquement se charger d'aller vérifier si les plaques encodées possèdent un abonnement, et y appliquer une réduction de 20%. Cette fonctionnalité a une optique de cohérence pour éviter que le programme ne fasse qu'une partie du travail et qu'il reste des manipulations manuelles.
+Lorsqu'une voiture sors du parking, le logiciel doit automatiquement se charger d'aller vérifier si la plaque encodée possède un abonnement, et appliquer une réduction de 20% si c'est le cas. Cette fonctionnalité a une optique de cohérence pour éviter que le programme ne fasse qu'une partie du travail et qu'il reste des manipulations manuelles.
 
 ### Réservation de places pour les abonnés :
 Priorité : Moyenne
 
 Utilisateurs : Employés
 
-Les employés doivent pouvoir réserver des places pour des abonnés à leur demande. Le fait de centraliser ces données permet d'éviter les erreurs de communication entre les différents acteurs de la gestion du parking.
+Les employés doivent pouvoir réserver des places pour des abonnés à leur demande. Les places réservées sont distinguées des places occupées sur l'interface. Le fait de centraliser ces données permet d'éviter les erreurs de communication entre les différents acteurs de la gestion du parking.
 
 ## 6. Exigences non fonctionnelles
 
@@ -154,6 +155,7 @@ Voici la temporalité idéale précisée par M. Stationneur :
 - Développement (2 à 3 mois)
 - Test et ajustements (1 mois)
 - Maintenance initiale (6 mois)
+
 Ce planning permettra au logiciel de répondre directement aux besoins des utilisateurs.
 
 ## 10. Minimum Viable Product
