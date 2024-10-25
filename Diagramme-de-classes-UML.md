@@ -1,6 +1,6 @@
 ## Diagramme
 
-![Capture d’écran 2024-10-25 102330](https://github.com/user-attachments/assets/c904668d-f537-441c-8104-6f641389496c)
+![Capture d’écran 2024-10-25 103413](https://github.com/user-attachments/assets/d8c6c62b-3a23-4cdb-9bb0-f013592baaf4)
 
 ## Explication
 
