@@ -80,5 +80,5 @@ classDiagram
     ParkingSpot "1" --> "1" Car : est occupée par
     Car <|-- NonSubscriber
     Car <|-- Subscriber
-    ParkingSpot --> Payment : génère / enregistre
+    ParkingSpot "1" --> "0..n" Payment : génère / enregistre
 ```
