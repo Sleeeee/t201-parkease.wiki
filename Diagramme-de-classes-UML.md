@@ -1,5 +1,7 @@
 ## Diagramme
 
+![Capture d’écran 2024-10-25 102330](https://github.com/user-attachments/assets/c904668d-f537-441c-8104-6f641389496c)
+
 ## Explication
 
 Le logiciel de gestion de parking implémente une série de classes pour ajouter un niveau d'abstraction et simplifier la logique.
