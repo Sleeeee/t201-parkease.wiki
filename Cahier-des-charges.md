@@ -30,14 +30,14 @@ Priorité : Très haute
 Utilisateurs : Gérant / Employés
 
 _Le système doit permettre de visualiser en temps réel les places disponibles dans le parking, ainsi que l'état d'occupation à chaque étage_ pour permettre aux employés de disposer d'un maximum d'informations pour donner leurs directives aux clients.
-> pour chaque étage on aura les places disponibles
+> Pour chaque étage on aura les places disponibles
 ### Suivi des entrées et sorties :
 Priorité : Très haute
 
 Utilisateurs : Employés
 
 Chaque entrée et sortie de véhicule doit être enregistrée, avec une simple saisie manuelle de la plaque d'immatriculation, de façon à connaître à tout moment le nombre de véhicules présents et les identifier, pour une meilleure gestion de l'occupation en temps réel.
-> enregistrer les entrées et sorties de véhicules avec mis à jour de la base de données
+> Enregistrer les entrées et sorties de véhicules avec mis à jour de la base de données
 ### Gestion des paiements :
 Priorité : Très haute
 
@@ -46,13 +46,15 @@ Utilisateurs : Employés / Gérant (vérification en fin de journée)
 Un module de gestion des paiements permettant aux employés d’enregistrer les transactions liées aux stationnements de manière fiable, et ainsi d'éviter tout désagrément causé par une perte de ticket par exemple, mais également de pouvoir plus aisément visualiser les rentrées d'argent. Ce module a pour objectif que, lorsqu'un véhicule souhaite quitter le parking, le temps de séjour et le montant correspondant soient affichés.
 
 Remarque : Le logiciel n'est pas destiné à effectuer les transactions, mais bien à encoder manuellement les paiements une fois effectués et validés par les employés.
+> Le système gardera un historique factures.
+le système calcul automatiquement les factures
 ### Alertes et notifications : 
 Priorité : Très haute
 
 Utilisateurs : Employés / Gérant (en cas de problème)
 
-Le logiciel doit alerter les responsables lorsque le parking est presque plein, ou si une anomalie se présente (une voiture qui reste trop longtemps par exemple), afin de détecter automatiquement les problèmes au lieu d'imposer des vérifications manuelles régulières. Ces notifications prennent la forme d'une bannière (de couleur variable selon l'importance de l'anomalie) visible sur l'interface, de manière à capter l'attention.
-
+Le logiciel doit alerter les responsables lorsque le parking est presque plein. Ces notifications prennent la forme d'une bannière (de couleur variable selon l'importance de l'anomalie) visible sur l'interface, de manière à capter l'attention.
+> Chaque entrée ou sortie de voiture mettra à jour une barre de remplissage du parking
 ### Journal d'activité et validation des données : 
 Priorité : Haute
 
@@ -60,28 +62,28 @@ Utilisateurs : Gérant / Employés
 
 Il est important de pouvoir visualiser un historique des commandes et l'employé ayant entré chaque commande, sous la forme d'un fichier de logs par exemple. De plus, une confirmation est demandé à l'utilisateur lors de chaque enregistrement (entrées/sorties/paiements).
 Ces mesures permettent d'ajouter un niveau de monitoring et de sécurité pour assurer la validité des données.
-
+> Le système stockera dans un fichier de log les évènements (entrées, sorties, facturation)
 ### Consultation de l'historique des déplacements :
 Priorité : Haute
 
 Utilisateurs : Gérant / Employés
 
 Chaque véhicule doit être identifiable, avec possibilité de récupérer toutes les informations le concernant. Cela permettra de vérifier des erreurs de paiements, ou encore de tracer certains véhicules en cas d'incident remarquable.
-
+> Chaque véhicule unique et lié à un client
 ### Rapports financiers et de fréquentation :
 Priorité : Haute
 
 Utilisateurs : Gérant (analyse) / Employés (consultation)
 
 Des statistiques du nombre de véhicules / de la somme d'argent perçue doivent être générées de manière quotidienne/mensuelle. Cela permettrait entre autre d'approfondir l'aperçu des heures de pointe, des périodes de haute/basse fréquentation, afin de pouvoir adapter au mieux la gestion du parking.
-
+> 
 ### Sécurité et gestion des abonnés :
 Priorité : Moyenne
 
 Utilisateurs : Gérant (gestion des abonnés) / Employés (consultation)
 
 Le parking a un système d'abonnement, qui offre des avantages aux membres qui y souscrivent. Le logiciel doit stocker toutes les informations nécessaires pour pouvoir gérer ces abonnements, et ainsi annuler le fait de devoir consulter un registre, résultant en un gain de temps et de fiabilité. Le gérant dispose d'une interface permettant de modifier la liste des abonnés (une personne : une voiture).
-
+> Les abonnées auront un tarifs plus bas
 ### Réductions pour abonnés réguliers : 
 Priorité : Moyenne
 
@@ -95,7 +97,7 @@ Priorité : Moyenne
 Utilisateurs : Employés
 
 Les employés doivent pouvoir réserver des places pour des abonnés à leur demande. Les places réservées sont distinguées des places occupées sur l'interface. Le fait de centraliser ces données permet d'éviter les erreurs de communication entre les différents acteurs de la gestion du parking.
-
+> l'utilisateur peut reserver une place pour un client afin qu'elle ne soit pas attribué à un autre client.
 ## 6. Exigences non fonctionnelles
 
 ### Performances sur un seul ordinateur
