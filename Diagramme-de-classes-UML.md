@@ -11,6 +11,7 @@ Chaque classe composant cette structure de parking dispose d'un numéro permetta
 
 Les objets ParkingSpot poossèdent plusieurs attributs : un id, unique dans l'intégralité du parking, un numéro d'ordre dans leur rangée, un statut (qui définit si la place est libre/occupée/réservée). Si elles sont réservées ou occupées, un objet Car est placé dans la variable d'instance linked_car.
 Les méthodes appliquées sur un ParkingSpot sont l'entrée, la sortie et la réservation d'une voiture, qui permettent les va-et-vient sur l'emplacement, le paiement qui sera effectué à la sortie, et la mise à jour de l'état au niveau de l'interface et du stockage.
+Lorsqu'une voiture se gare sur l'emplacement, la date et l'heure sont relevées et stockées afin de permettre le calcul du prix.
 
 La classe Car dispose d'une plaque d'immatriculation et d'un tarif horaire. Les classes Subscriber et NonSubscriber héritent de Car. Un non-abonné dispose de la méthode additionnelle subscribe() afin de s'abonner, et l'abonné peut se désabonner et réserver une place.
 
