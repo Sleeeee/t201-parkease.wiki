@@ -17,9 +17,15 @@ Lors de l'initialisation du programme, un objet ParkingLot est créé. C'est cet
 - linked_car : si elles sont réservées ou occupées, un objet Car est placé dans cette variable d'instance
 - enter()/exit()/book() : entrée, sortie et réservation, permettant les va-et-vient sur l'emplacement, le paiement qui sera effectué à la sortie, et la mise à jour de l'état au niveau de l'interface et du stockage (enregistrement du passage de la voiture). Lorsqu'une voiture se gare sur l'emplacement, la date et l'heure sont relevées et stockées. Lorsque cette voiture libère la place, l'instant d'entrée est réupéré afin de permettre le calcul du prix, et de stocker la transaction par l'utilisation d'un objet Payment.
 
-La classe Car dispose d'une plaque d'immatriculation et d'un tarif horaire. Les classes Subscriber et NonSubscriber héritent de Car, et les objets sont instanciés en Subsciber ou NonSubscriber selon la présence ou non de la plaque d'immatriculation dans la liste des abonnements. Un non-abonné dispose de la méthode additionnelle subscribe() afin de s'abonner, et l'abonné peut se désabonner et réserver une place.
+### Car
+- registration_plate : plaque d'immatriculation unique
+- hourly_rate : tarif horaire
 
-Un objet Payment est caractérisé par son montant, la date et heure à laquelle il est effectué, et la plaque d'immatriculation ayant passé la transaction. Elle possède une méthode permettant de la stocker afin de disposer d'un historique.
+### Subscriber / NonSubscriber
+ Les classes Subscriber et NonSubscriber héritent de Car, et les objets sont instanciés en Subsciber ou NonSubscriber selon la présence ou non de la plaque d'immatriculation dans la liste des abonnements. Un non-abonné dispose de la méthode additionnelle subscribe() afin de s'abonner, et l'abonné a un tarif horaire 20% inférieur à celui d'un non-abonné. Il peut également se désabonner et réserver des places.
+
+### Payment
+Un objet Payment est caractérisé par son montant, la date et heure à laquelle il est effectué, la plaque d'immatriculation ayant passé la transaction, et l'identifiant de la place correspondante. Elle possède une méthode permettant de la stocker afin de disposer d'un historique.
 
 ## Code MermaidJS
 ```
