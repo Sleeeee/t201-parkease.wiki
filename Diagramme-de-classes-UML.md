@@ -70,6 +70,7 @@ classDiagram
         + amount : float
         + datetime : datetime
         + registration_plate : str
+        + spot_id : int
         + upload_status() void
     }
 
@@ -79,5 +80,5 @@ classDiagram
     ParkingSpot "1" --> "1" Car : est occupée par
     Car <|-- NonSubscriber
     Car <|-- Subscriber
-    Car --> Payment : pay()
+    ParkingSpot --> Payment : génère / enregistre
 ```
