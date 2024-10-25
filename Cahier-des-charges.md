@@ -37,7 +37,7 @@ Priorité : Très haute
 Utilisateurs : Employés
 
 Chaque entrée et sortie de véhicule doit être enregistrée, avec une simple saisie manuelle de la plaque d'immatriculation, de façon à connaître à tout moment le nombre de véhicules présents et les identifier, pour une meilleure gestion de l'occupation en temps réel.
-> Enregistrer les entrées et sorties de véhicules avec mis à jour de la base de données
+> Enregistrer les entrées et sorties de véhicules avec mise à jour de la base de données
 ### Gestion des paiements :
 Priorité : Très haute
 
