@@ -69,7 +69,7 @@ Priorité : Haute
 Utilisateurs : Gérant / Employés
 
 Chaque véhicule doit être identifiable, avec possibilité de récupérer toutes les informations le concernant. Cela permettra de vérifier des erreurs de paiements, ou encore de tracer certains véhicules en cas d'incident remarquable.
-> Chaque véhicule unique et lié à un client
+> Chaque véhicule est unique et caractérisé par sa plaque d'immatriculation
 ### Rapports financiers et de fréquentation :
 Priorité : Haute
 
