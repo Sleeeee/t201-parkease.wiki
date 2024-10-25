@@ -30,7 +30,7 @@ Priorité : Très haute
 Utilisateurs : Gérant / Employés
 
 _Le système doit permettre de visualiser en temps réel les places disponibles dans le parking, ainsi que l'état d'occupation à chaque étage_ pour permettre aux employés de disposer d'un maximum d'informations pour donner leurs directives aux clients.
-> Pour chaque étage on aura les places disponibles
+> Pour chaque étage pourra voir les places disponibles
 ### Suivi des entrées et sorties :
 Priorité : Très haute
 
