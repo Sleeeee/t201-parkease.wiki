@@ -15,7 +15,7 @@ La classe Car dispose d'une plaque d'immatriculation et d'un tarif horaire. Les 
 Un objet Payment est caractérisé par son montant, la date et heure à laquelle il est effectué, et la plaque d'immatriculation ayant passé la transaction. Elle possède une méthode permettant de l'encoder dans la base de données.
 
 ## Code MermaidJS
-
+```
 classDiagram
     class ParkingLot {
         + lot_number : int
@@ -78,3 +78,4 @@ classDiagram
     Car <|-- NonSubscriber
     Car <|-- Subscriber
     Car --> Payment : pay()
+```
