@@ -1,4 +1,4 @@
-<span style="color:red">Cahier des charges pour un système de gestion de parking </span>
+Cahier des charges pour un système de gestion de parking
 
 M. Antoine Stationneur
 
@@ -30,7 +30,7 @@ Priorité : Très haute
 Utilisateurs : Gérant / Employés
 
 _Le système doit permettre de visualiser en temps réel les places disponibles dans le parking, ainsi que l'état d'occupation à chaque étage_ pour permettre aux employés de disposer d'un maximum d'informations pour donner leurs directives aux clients.
-> Pour chaque étage pourra voir les places disponibles
+> Le logiciel permet de visualiser le status des emplacements.
 ### Suivi des entrées et sorties :
 Priorité : Très haute
 
@@ -46,8 +46,7 @@ Utilisateurs : Employés / Gérant (vérification en fin de journée)
 Un module de gestion des paiements permettant aux employés d’enregistrer les transactions liées aux stationnements de manière fiable, et ainsi d'éviter tout désagrément causé par une perte de ticket par exemple, mais également de pouvoir plus aisément visualiser les rentrées d'argent. Ce module a pour objectif que, lorsqu'un véhicule souhaite quitter le parking, le temps de séjour et le montant correspondant soient affichés.
 
 Remarque : Le logiciel n'est pas destiné à effectuer les transactions, mais bien à encoder manuellement les paiements une fois effectués et validés par les employés.
-> Le système gardera un historique factures.
-le système calcul automatiquement les factures
+> Le système calcule le prix correspondant et conserve un historique des paiements.
 ### Alertes et notifications : 
 Priorité : Très haute
 
@@ -62,7 +61,7 @@ Utilisateurs : Gérant / Employés
 
 Il est important de pouvoir visualiser un historique des commandes et l'employé ayant entré chaque commande, sous la forme d'un fichier de logs par exemple. De plus, une confirmation est demandé à l'utilisateur lors de chaque enregistrement (entrées/sorties/paiements).
 Ces mesures permettent d'ajouter un niveau de monitoring et de sécurité pour assurer la validité des données.
-> Le système stockera dans un fichier de log les évènements (entrées, sorties, facturation)
+> Le système stocke les logs des évènements (entrées, sorties, paiements)
 ### Consultation de l'historique des déplacements :
 Priorité : Haute
 
@@ -76,28 +75,28 @@ Priorité : Haute
 Utilisateurs : Gérant (analyse) / Employés (consultation)
 
 Des statistiques du nombre de véhicules / de la somme d'argent perçue doivent être générées de manière quotidienne/mensuelle. Cela permettrait entre autre d'approfondir l'aperçu des heures de pointe, des périodes de haute/basse fréquentation, afin de pouvoir adapter au mieux la gestion du parking.
-> 
+> Le logiciel permet de générer des statistiques à partir des données stockées
 ### Sécurité et gestion des abonnés :
 Priorité : Moyenne
 
 Utilisateurs : Gérant (gestion des abonnés) / Employés (consultation)
 
 Le parking a un système d'abonnement, qui offre des avantages aux membres qui y souscrivent. Le logiciel doit stocker toutes les informations nécessaires pour pouvoir gérer ces abonnements, et ainsi annuler le fait de devoir consulter un registre, résultant en un gain de temps et de fiabilité. Le gérant dispose d'une interface permettant de modifier la liste des abonnés (une personne : une voiture).
-> Les abonnées auront un tarifs plus bas
+> Le gérant peut encoder un véhicule pour lui accorder/ôter le statut d'abonné
 ### Réductions pour abonnés réguliers : 
 Priorité : Moyenne
 
 Utilisateurs : Employés
 
 Lorsqu'une voiture sors du parking, le logiciel doit automatiquement se charger d'aller vérifier si la plaque encodée possède un abonnement, et appliquer une réduction de 20% si c'est le cas. Cette fonctionnalité a une optique de cohérence pour éviter que le programme ne fasse qu'une partie du travail et qu'il reste des manipulations manuelles.
-
+> Une réduction est automatiquement appliquée si la plaque d'immatriculation correspond à un abonné
 ### Réservation de places pour les abonnés :
 Priorité : Moyenne
 
 Utilisateurs : Employés
 
 Les employés doivent pouvoir réserver des places pour des abonnés à leur demande. Les places réservées sont distinguées des places occupées sur l'interface. Le fait de centraliser ces données permet d'éviter les erreurs de communication entre les différents acteurs de la gestion du parking.
-> l'utilisateur peut reserver une place pour un client afin qu'elle ne soit pas attribué à un autre client.
+> Un employé peut reserver une place pour un client abonné afin qu'elle ne soit pas attribuée à un autre client.
 ## 6. Exigences non fonctionnelles
 
 ### Performances sur un seul ordinateur
