@@ -2,8 +2,6 @@
 
 ![Capture d’écran 2024-10-25 103413](https://github.com/user-attachments/assets/d8c6c62b-3a23-4cdb-9bb0-f013592baaf4)
 
-## Explication
-
 ### ParkingLot / ParkingFloor / ParkingRow
 Le logiciel de gestion de parking implémente une série de classes pour ajouter un niveau d'abstraction et simplifier la logique.
 Lors de l'initialisation du programme, un objet ParkingLot est créé. C'est cet objet qui contiendra l'intégralité des places de parking de manière structurée. 
