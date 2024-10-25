@@ -174,7 +174,13 @@ Ce planning permettra au logiciel de répondre directement aux besoins des utili
 
 ## 10. Minimum Viable Product
 
-La première version du produit permettra simplement de suivre en temps réel l'occupation des places et d'enregistrer les entrées et sorties des véhicules. Ce Minimum Viable Product (MVP) permettra déjà à M. Stationneur de simplifier la gestion quotidienne de son parking.
+Le MVP du projet de gestion de parking consiste en une interface logicielle simple permettant de suivre et gérer l'occupation des emplacements en temps réel. À chaque entrée ou sortie, le système enregistre les informations du véhicule (identifié par sa plaque d'immatriculation) et met à jour une base de données qui conserve un historique complet des événements, tels que les entrées, les sorties, et les paiements.
+
+Le logiciel calcule automatiquement les frais de stationnement en fonction de la durée et applique des réductions aux véhicules enregistrés en tant qu'abonnés. Une barre de remplissage indique visuellement l'état d'occupation du parking, permettant de voir rapidement le nombre de places disponibles. Les utilisateurs peuvent générer des statistiques basées sur les données collectées, telles que les heures de pointe, les revenus générés, et l'utilisation des emplacements.
+
+Le gérant peut gérer les abonnements en accordant ou en retirant le statut d'abonné à un véhicule. De plus, il est possible de réserver des places pour les abonnés, afin d'assurer qu'une place leur soit toujours disponible, même en période de forte affluence.
+
+L'interface est conçue pour être intuitive, offrant une gestion efficace du parking avec une visibilité en temps réel sur les événements et l'occupation, tout en permettant des ajustements administratifs et l'analyse des données collectées.
 
 ***
 Version actualisée du chatbot d'Antoine : https://chatgpt.com/share/670fd334-b824-8003-be09-198b6667f278
