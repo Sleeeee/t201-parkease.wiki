@@ -1,4 +1,4 @@
-Cahier des charges pour un système de gestion de parking
+<span style="color:red">Cahier des charges pour un système de gestion de parking </span>
 
 M. Antoine Stationneur
 
@@ -29,15 +29,15 @@ Priorité : Très haute
 
 Utilisateurs : Gérant / Employés
 
-Le système doit permettre de visualiser en temps réel les places disponibles dans le parking, ainsi que l'état d'occupation à chaque étage pour permettre aux employés de disposer d'un maximum d'informations pour donner leurs directives aux clients.
-
+_Le système doit permettre de visualiser en temps réel les places disponibles dans le parking, ainsi que l'état d'occupation à chaque étage_ pour permettre aux employés de disposer d'un maximum d'informations pour donner leurs directives aux clients.
+> pour chaque étage on aura les places disponibles
 ### Suivi des entrées et sorties :
 Priorité : Très haute
 
 Utilisateurs : Employés
 
 Chaque entrée et sortie de véhicule doit être enregistrée, avec une simple saisie manuelle de la plaque d'immatriculation, de façon à connaître à tout moment le nombre de véhicules présents et les identifier, pour une meilleure gestion de l'occupation en temps réel.
-
+> enregistrer les entrées et sorties de véhicules avec mis à jour de la base de données
 ### Gestion des paiements :
 Priorité : Très haute
 
@@ -46,7 +46,6 @@ Utilisateurs : Employés / Gérant (vérification en fin de journée)
 Un module de gestion des paiements permettant aux employés d’enregistrer les transactions liées aux stationnements de manière fiable, et ainsi d'éviter tout désagrément causé par une perte de ticket par exemple, mais également de pouvoir plus aisément visualiser les rentrées d'argent. Ce module a pour objectif que, lorsqu'un véhicule souhaite quitter le parking, le temps de séjour et le montant correspondant soient affichés.
 
 Remarque : Le logiciel n'est pas destiné à effectuer les transactions, mais bien à encoder manuellement les paiements une fois effectués et validés par les employés.
-
 ### Alertes et notifications : 
 Priorité : Très haute
 
