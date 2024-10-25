@@ -4,15 +4,20 @@
 
 ## Explication
 
+### ParkingLot / ParkingFloor / ParkingRow
 Le logiciel de gestion de parking implémente une série de classes pour ajouter un niveau d'abstraction et simplifier la logique.
-Lors de l'initialisation du programme, un objet ParkingLot est créé. C'est cet objet qui contiendra l'intégralité des places de parking de manière structurée. Il possède une variable d'instance floors, qui est un dictionnaire reliant des int (le numéro d'étage : 0, 3, -2, ...) à des objets ParkingFloor. Le ParkingFloor à son tour possède un attribut rows, un dictionnaire mappant un int à des ParkingRow, qui eux-même possèdent un attribut spots contenant l'ensemble des objets ParkingSpot, toujours sous forme de dictionnaire.
+Lors de l'initialisation du programme, un objet ParkingLot est créé. C'est cet objet qui contiendra l'intégralité des places de parking de manière structurée. 
+- parking_lot_object.floors : dictionnaire reliant des int (le numéro d'étage : 0, 3, -2, ...) à des objets ParkingFloor.
+- parking_floor_object.rows : dictionnaire reliant des int à des ParkingRow
+- parking_row_object.spots : dictionnaire reliant des int à des ParkingSpot
+- [lot/floor/row/spot]_number : numéro permettant d'identifier l'objet au sein de son contenant
+- [add/remove]_spot() : permettent par le biais du dictionnaire passé en argument, de créer un ParkingSpot à l'emplacement indiqué. Cela permettra de créer l'objet ParkingLot dynamiquement en fonction des données stockées sur disque, mais également de moduler le parking virtuel selon l'évolution du parking réel. Il est possible, en ajoutant un emplacement à un étage non existant par exemple, de créer l'étage, la rangée spécifiée, et y insérer la place de parking.
 
-Chaque classe composant cette structure de parking dispose d'un numéro permettant de l'identifier, et également de méthodes add_spot() et remove_spot(), permettant par le biais du dictionnaire passé en argument, de créer un ParkingSpot à l'emplacement indiqué. Cela permettra de créer l'objet ParkingLot dynamiquement en fonction des données stockées sur disque, mais également de moduler le parking virtuel selon l'évolution du parking réel.
-Ces méthodes permettent également, par le biais d'ajouter un emplacement à un étage non existant par exemple, de créer l'étage, la rangée spécifiée, et y insérer la place de parking.
-
-Les objets ParkingSpot poossèdent plusieurs attributs : un id, unique dans l'intégralité du parking, un numéro d'ordre dans leur rangée, un statut (qui définit si la place est libre/occupée/réservée). Si elles sont réservées ou occupées, un objet Car est placé dans la variable d'instance linked_car.
-Les méthodes appliquées sur un ParkingSpot sont l'entrée, la sortie et la réservation d'une voiture, qui permettent les va-et-vient sur l'emplacement, le paiement qui sera effectué à la sortie, et la mise à jour de l'état au niveau de l'interface et du stockage.
-Lorsqu'une voiture se gare sur l'emplacement, la date et l'heure sont relevées et stockées. Lorsque cette voiture libère la place, l'instant d'entrée est réupéré afin de permettre le calcul du prix, et de stocker la transaction par l'utilisation d'un objet Payment.
+### ParkingSpot
+- id : unique dans l'intégralité du parking, 
+- spot_number : numéro d'ordre dans leur rangée, un statut (qui définit si la place est libre/occupée/réservée)
+- linked_car : si elles sont réservées ou occupées, un objet Car est placé dans cette variable d'instance
+- enter()/exit()/book() : entrée, sortie et réservation, permettant les va-et-vient sur l'emplacement, le paiement qui sera effectué à la sortie, et la mise à jour de l'état au niveau de l'interface et du stockage (enregistrement du passage de la voiture). Lorsqu'une voiture se gare sur l'emplacement, la date et l'heure sont relevées et stockées. Lorsque cette voiture libère la place, l'instant d'entrée est réupéré afin de permettre le calcul du prix, et de stocker la transaction par l'utilisation d'un objet Payment.
 
 La classe Car dispose d'une plaque d'immatriculation et d'un tarif horaire. Les classes Subscriber et NonSubscriber héritent de Car. Un non-abonné dispose de la méthode additionnelle subscribe() afin de s'abonner, et l'abonné peut se désabonner et réserver une place.
 
