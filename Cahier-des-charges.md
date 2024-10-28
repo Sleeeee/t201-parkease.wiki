@@ -180,7 +180,9 @@ Lors des sorties, le logiciel calcule automatiquement les frais de stationnement
 
 Une barre de remplissage indique visuellement l'état d'occupation du parking, permettant de voir rapidement le nombre de places disponibles.
 
-L'interface primitive du MVP est cependant conçue pour être intuitive, offrant une gestion efficace du parking avec une visibilité en temps réel sur les événements et l'occupation.
+Les abonnements, considérés comme une fonctionnalité de priorité moyenne, ne sont pas encore implémentés et seront pris en charge dans l'itération suivante.
+
+L'interface primitive du MVP est conçue pour être simpliste et intuitive, offrant une gestion efficace du parking avec une visibilité en temps réel sur les événements et l'occupation.
 
 ***
 Version actualisée du chatbot d'Antoine : https://chatgpt.com/share/670fd334-b824-8003-be09-198b6667f278
