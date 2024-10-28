@@ -176,7 +176,9 @@ Ce planning permettra au logiciel de répondre directement aux besoins des utili
 
 Le MVP du projet de gestion de parking consiste en une interface graphique simple permettant de suivre et gérer l'occupation des emplacements en temps réel. Les places sont représentées sous la forme de texte (par exemple Place 32 : occupée par 1-ABC-234). À chaque entrée ou sortie, un employé encode l'emplacement concerné et la plaque d'immatriculation du véhicule (vide si la place se libère). Le logiciel se charge de mettre à jour une base de données qui conserve un historique complet des entrées, sorties, de la configuration du parking et des paiements.
 
-Lors des sorties, le logiciel calcule automatiquement les frais de stationnement en fonction de la durée (stockée sous forme de relation entre l'emplacement et l'heure d'arrivée du véhicule). Une barre de remplissage indique visuellement l'état d'occupation du parking, permettant de voir rapidement le nombre de places disponibles.
+Lors des sorties, le logiciel calcule automatiquement les frais de stationnement en fonction de la durée (stockée sous forme de relation entre l'emplacement et l'heure d'arrivée du véhicule). L'employé a alors la responsabilité de procéder manuellement au paiement et de confirmer la transaction directement sur l'interface.
+
+Une barre de remplissage indique visuellement l'état d'occupation du parking, permettant de voir rapidement le nombre de places disponibles.
 
 L'interface primitive du MVP est cependant conçue pour être intuitive, offrant une gestion efficace du parking avec une visibilité en temps réel sur les événements et l'occupation.
 
