@@ -174,9 +174,9 @@ Ce planning permettra au logiciel de répondre directement aux besoins des utili
 
 ## 10. Minimum Viable Product
 
-Le MVP du projet de gestion de parking consiste en une interface graphique simple permettant de suivre et gérer l'occupation des emplacements en temps réel. Les places sont représentées sous la forme de texte (par exemple Place 32 : occupée par 1-ABC-234). À chaque entrée ou sortie, un employé encode l'emplacement concerné et la plaque d'immatriculation du véhicule (vide si la place se libère). Le logiciel se charge de mettre à jour une base de données qui conserve un historique complet des entrées, sorties, de la configuration du parking et des paiements.
+Le MVP du projet de gestion de parking consiste en une interface graphique simple permettant de suivre et gérer l'occupation des emplacements en temps réel. Les places sont représentées sous la forme d'une liste à puces (par exemple, Place 32 : occupée par 1-ABC-234). À chaque entrée ou sortie, un employé encode l'emplacement concerné et la plaque d'immatriculation du véhicule (vide si la place se libère). Le logiciel se charge de mettre à jour une base de données qui conserve un historique complet des entrées, sorties, de la configuration du parking et des paiements. Il est possible de consulter l'historique des déplacements sous forme de liste à puce (par exemple, Place 32 - 1-ABC-234 - heure d'arrivée : 12:00 - heure de départ : 22:00)
 
-Lors des sorties, le logiciel calcule automatiquement les frais de stationnement en fonction de la durée (stockée sous forme de relation entre l'emplacement et l'heure d'arrivée du véhicule). L'employé a alors la responsabilité de procéder manuellement au paiement et de confirmer la transaction directement sur l'interface.
+Lors des sorties, le logiciel calcule automatiquement les frais de stationnement en fonction de la durée (stockée sous forme de relation entre l'emplacement et l'heure d'arrivée du véhicule). L'employé a alors la responsabilité de procéder manuellement au paiement et de confirmer la transaction directement sur l'interface. Il est possible de visualiser les paiements effectués sous forme d'une liste à puces (par exemple, 1-ABC-234 a payé 12.00€).
 
 Une barre de remplissage indique visuellement l'état d'occupation du parking, permettant de voir rapidement le nombre de places disponibles.
 
