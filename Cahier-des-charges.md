@@ -30,7 +30,7 @@ Priorité : Très haute
 Utilisateurs : Gérant / Employés
 
 _Le système doit permettre de visualiser en temps réel les places disponibles dans le parking, ainsi que l'état d'occupation à chaque étage_ pour permettre aux employés de disposer d'un maximum d'informations pour donner leurs directives aux clients.
-> Le logiciel permet de visualiser le statut des emplacements.
+> Le logiciel permet de visualiser le statut des emplacements
 ### Suivi des entrées et sorties :
 Priorité : Très haute
 
