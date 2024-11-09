@@ -19,13 +19,15 @@ Lors de l'initialisation du programme, un objet ParkingLot est créé. C'est cet
 
 ### Car
 - registration_plate : plaque d'immatriculation unique
-- hourly_rate : tarif horaire
 
-### Subscriber / NonSubscriber
- Les classes Subscriber et NonSubscriber héritent de Car, et les objets sont instanciés en Subsciber ou NonSubscriber selon la présence ou non de la plaque d'immatriculation dans la liste des abonnements. Un non-abonné dispose de la méthode additionnelle subscribe() afin de s'abonner, et l'abonné a un tarif horaire 20% inférieur à celui d'un non-abonné. Il peut également se désabonner et réserver des places.
+### PremiumCar / StandardCar
+ Les classes PremiumCar et StandardCar héritent de Car, et les objets sont instanciés en PremiumCar ou StandardCar selon la présence ou non de la plaque d'immatriculation dans la liste des abonnements. Ces deux classes possèdent un tarif horaire, réduit pour les abonnés. Un non-abonné dispose de la méthode additionnelle subscribe() afin de s'abonner, et l'abonné a un tarif horaire 20% inférieur à celui d'un non-abonné. Il peut également se désabonner et réserver des places.
 
 ### Payment
 Un objet Payment est caractérisé par son montant, la date et heure à laquelle il est effectué, la plaque d'immatriculation ayant passé la transaction, et l'identifiant de la place correspondante. Elle possède une méthode permettant de la stocker afin de disposer d'un historique.
+
+### Controllers
+Les controllers sont la connexion entre l'interface graphique et la base de données. Ils donnent une meilleure structure au code, et permettent de faire des vérifications avant d'altérer la database. Ils emploient les autres classes et leurs méthodes afin d'assurer une lisibilité maximale de leurs fonctions.
 
 ## Code MermaidJS
 ```
@@ -60,21 +62,21 @@ classDiagram
         + exit() void
         + book(Car) void
         + pay() void
-        + update_status() void
     }
 
     class Car {
         + registration_plate : str
-        + hourly_rate : float
     }
 
-    class NonSubscriber {
+    class PremiumCar {
+        + hourly_rate : float
         + subscribe() void
     }
 
-    class Subscriber {
+    class StandardCar {
+        + hourly_rate : float
         + unsubscribe() void
-        + book(spot_id) int
+        + book(spot_id : int) int
     }
 
     class Payment {
@@ -82,14 +84,51 @@ classDiagram
         + datetime : datetime
         + registration_plate : str
         + spot_id : int
-        + upload_status() void
+    }
+
+    class ParkingController {
+        + parking_lot : ParkingLot
+        + fetch_parking_data() void
+        + create_new_spot(floor_number: int, row_number : int, spot_number : int) str
+        + delete_spot(floor_number: int, row_number : int, spot_number : int) str
+        + new_entry (floor_number: int, row_number : int, spot_number : int, registration_plate : str) str
+        + new_exit(floor_number: int, row_number : int, spot_number : int, registration_plate : str) str
+    }
+
+    class PaymentsController {
+        + fetch_payments_data() list
+    }
+
+    class AnalyticsController {
+        + fetch_usage_data() list
+    }
+
+    class DatabaseController {
+        + directory : path
+        + path : path
+        + init_database() void
+        + fetch_all_parking_spots() list
+        + fetch_last_spot_usage(spot_id : int) list
+        + fetch_last_usage_time(spot_id : int) list
+        + create_parking_spot(floor_number : int, row_number : int, spot_number : int) void
+        + delete_parking_spot(floor_number: int, row_number : int, spot_number : int)
+        + new_entry(spot_id : int, registration_plate : str) void
+        + new_exit(spot_id : int, registration_plate : str) void
+        + fetch_all_payments() list
+        + new_payment(usage_id : int, registration_plate : str, amount : float) void
+        + fetch_all_usages() list
     }
 
     ParkingLot "1" *-- "0..n" ParkingFloor : constitue
     ParkingFloor "1" *-- "0..n" ParkingRow : constitue
     ParkingRow "1" *-- "0..n" ParkingSpot : constitue
-    ParkingSpot "1" --> "1" Car : est occupée par
-    Car <|-- NonSubscriber
-    Car <|-- Subscriber
+    ParkingSpot "1" --> "0..1" Car : est occupée par
+    Car <|-- PremiumCar
+    Car <|-- StandardCar
     ParkingSpot "1" --> "0..n" Payment : génère / enregistre
+    ParkingController "1" *-- "1" ParkingLot : contient / est géré par
+    ParkingController --> DatabaseController : emploie les méthodes de
+    PaymentsController --> Payment : récupère l'historique
+    PaymentsController --> DatabaseController : emploie les méthodes de
+    AnalyticsController --> DatabaseController : emploie les méthodes de
 ```
