@@ -1,24 +1,17 @@
-## ParkingLot (ParkingFloor et ParkingRow agissent selon la même logique)
+## ParkingLot (ParkingFloor et ParkingRow agissent selon la même logique) - [source](https://github.com/Sleeeee/t201-parkease/blob/main/src/models.py)
 ### \_\_init\_\_()
 ### add_spot(spot: dict[str: int])
 ### remove_spot(spot: dict[str: int])
 
-## ParkingSpot
-### \_\_init()\_\_
-### enter(registration_plate: str) : void
-### exit(registration_plate: str) : void
-### book(registration_plate: str) : void
-### pay(registration_plate: str, time_spent : float)
-
-## StandardCar
-### subscribe()
-
-## PremiumCar
+## PremiumCar - [source](https://github.com/Sleeeee/t201-parkease/blob/main/src/models.py)
 ### unsubscribe()
 ### book()
 
-## ParkingController
+## ParkingController - [source](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/parking_controller.py)
 ### create_new_spot(floor_number: int, row_number: int, spot_number: int) : str
 ### delete_spot(floor_number: int, row_number: int, spot_number: int) : str
 ### new_entry(floor_number: int, row_number: int, spot_number: int) : str
 ### new_exit(floor_number: int, row_number: int, spot_number: int) : str
+
+## StandardCar - [source](https://github.com/Sleeeee/t201-parkease/blob/main/src/models.py)
+### subscribe()
