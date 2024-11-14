@@ -1,11 +1,9 @@
 ## ParkingLot (ParkingFloor et ParkingRow agissent selon la même logique) - [source](https://github.com/Sleeeee/t201-parkease/blob/main/src/models.py)
 ### \_\_init\_\_(self, lot_number: int)
-```
 """
 PRE : lot_number est un entier
 POST : l'objet ParkingLot possède un numéro d'identification et un dictionnaire vide contenant les étages (qui contiendront les rangées, qui elles contiendront les emplacements)
 """
-```
 ### add_spot(spot: dict[str: int])
 ```
 """
