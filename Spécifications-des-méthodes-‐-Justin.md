@@ -42,3 +42,4 @@ POST : Le statut de l'emplacement est libre, aucune voiture n'est liée à l'emp
 RETURNS : Un str contenant un message d'erreur  si l'emplacement n'est pas occupé, si la plaque d'immatriculation ne correspond pas avec celle enregistrée dans ParkingSpot.linked_car.registration_plate, ou si l'emplacement n'existe pas. Un str vide si tout se passe comme prévu
 """
 ```
+NB : [ParkingSpot.exit()](https://github.com/Sleeeee/t201-parkease/wiki/Sp%C3%A9cifications-des-m%C3%A9thodes-%E2%80%90-Arnaud) renvoie une AssertionError si l'emplacement est libre
