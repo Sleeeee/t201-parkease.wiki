@@ -1,5 +1,5 @@
 ## ParkingLot (ParkingFloor et ParkingRow agissent selon la même logique)
-### __init__()
+### \_\_init\_\_()
 ### add_spot(spot: dict[str: int])
 ### remove_spot(spot: dict[str: int])
 
