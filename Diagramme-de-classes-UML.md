@@ -58,9 +58,9 @@ classDiagram
         + spot_number : int
         + status : string
         + linked_car : Car
-        + enter(Car) void
+        + enter(registration_plate: str) void
         + exit() void
-        + book(Car) void
+        + book(registration_plate: str) void
         + pay() void
     }
 
@@ -70,13 +70,10 @@ classDiagram
 
     class PremiumCar {
         + hourly_rate : float
-        + subscribe() void
     }
 
     class StandardCar {
         + hourly_rate : float
-        + unsubscribe() void
-        + book(spot_id : int) int
     }
 
     class Payment {
@@ -93,6 +90,8 @@ classDiagram
         + delete_spot(floor_number: int, row_number : int, spot_number : int) str
         + new_entry (floor_number: int, row_number : int, spot_number : int, registration_plate : str) str
         + new_exit(floor_number: int, row_number : int, spot_number : int, registration_plate : str) str
+        + reserve_spot(spot_id: int, registration_plate: str) void
+        + cancel_reservation(spot_id: int, registration_plate: str) void
     }
 
     class PaymentsController {
