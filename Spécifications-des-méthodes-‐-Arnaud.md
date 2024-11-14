@@ -1,13 +1,17 @@
 ## ParkingSpot - [source](https://github.com/Sleeeee/t201-parkease/blob/main/src/models.py)
 ### \_\_init\_\_(id : int, spot_number : int, status : str)
--PRE : id est un int identifiant le spot de parking, spot_number est un int correspondant au numéro du spot dans sa rangée et status est une string décrivant si le spot est occupé, libre ou booké
-
--POST : Initialise les variables d'instances
-### enter(registration_plate: str) : void
--PRE : registration_plate est une string identifiant la plaque du véhicule qui rentre dans le spot
--POST : change le status 
-### exit(registration_plate: str) : void
-### book(registration_plate: str) : void
-``` 
-``` 
+- PRE : id est un int identifiant le spot de parking, spot_number est un int correspondant au numéro du spot dans sa rangée et status est une string décrivant si le spot est occupé, libre ou booké
+- POST : Initialise les variables d'instances
+### enter(registration_plate: str)
+- PRE : registration_plate est une string identifiant la plaque du véhicule qui rentre dans le spot
+- POST : Change le statut du spot en "occupé" si le spot était libre et attribue une voiture avec sa plaque au spot.
+- RAISES : AssertError si le spot n'était pas "libre", TypeError si la Registration_plate n'est pas une string,
+### exit(registration_plate: str)
+- PRE : registration_plate est une string identifiant la plaque du véhicule qui sort du spot
+- POST : Change le statut du spot en "libre" si le spot était occupé et désattribue la voiture désignée de ce spot
+- RAISES : AssertError si le spot n'était pas "occupé" et si la plaque entrée dans les paramètres ne correspond pas à la plaque du véhicule sur le spot, TypeError si la Registration_plate n'est pas une string
+### book(registration_plate: str)
+- PRE : registration_plate est une string identifiant la plaque du véhicule qui veut booker un spot
+- POST : change le statut du spot en "booké", lui attribue un identifiant de booking, tout ça si le client est premium
+- RAISES : AssertError si le client n'est pas premium et/ou que la place était occupée, TypeError si la Registration_plate n'est pas une string 
 ### pay(registration_plate: str, time_spent : float)
