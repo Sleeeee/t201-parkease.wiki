@@ -1,6 +1,6 @@
 ## Diagramme
 
-![Capture](https://github.com/user-attachments/assets/4442ab47-dc1a-43a5-a587-26db4cc999db)
+![Capture d’écran 2024-11-14 115422](https://github.com/user-attachments/assets/cacfff97-d2b9-47d9-a59b-6931589316f2)
 
 ### ParkingLot / ParkingFloor / ParkingRow
 Le logiciel de gestion de parking implémente une série de classes pour ajouter un niveau d'abstraction et simplifier la logique.
