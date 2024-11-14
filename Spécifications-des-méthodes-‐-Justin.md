@@ -3,6 +3,7 @@
 ```
 PRE :
 POST :
+```
 ### add_spot(spot: dict[str: int])
 ```
 PRE :
