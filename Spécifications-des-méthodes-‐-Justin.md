@@ -28,10 +28,10 @@ RAISES : KeyError si l'emplacement n'existe pas / TypeError si spot n'est pas un
 ```
 """
 PRE : floor_number, row_number et spot_number sont des entiers désignant la place de parking
-POST : Retourne un str contenant un message d'erreur si l'emplacement est déjà occupé où s'il n'existe pas
+POST : Le statut de l'emplacement est occupé, la voiture liée à l'emplacement correspond à la plaque d'immatriculation, et la base de données contient une nouvelle entrée. Retourne un str contenant un message d'erreur si l'emplacement est déjà occupé où s'il n'existe pas
 """
 ```
-[ParkingSpot.enter()](https://github.com/Sleeeee/t201-parkease/wiki/Sp%C3%A9cifications-des-m%C3%A9thodes-%E2%80%90-Arnaud) renvoie une AssertionError si l'emplacement est occupé
+NB : [ParkingSpot.enter()](https://github.com/Sleeeee/t201-parkease/wiki/Sp%C3%A9cifications-des-m%C3%A9thodes-%E2%80%90-Arnaud) renvoie une AssertionError si l'emplacement est occupé
 
 ### new_exit(floor_number: int, row_number: int, spot_number: int) : str
 ```
