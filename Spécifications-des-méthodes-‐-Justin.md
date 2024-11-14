@@ -4,7 +4,7 @@
 ### remove_spot(spot: dict[str: int])
 
 ## ParkingSpot
-### __init()__
+### \_\_init()\_\_
 ### enter(registration_plate: str) : void
 ### exit(registration_plate: str) : void
 ### book(registration_plate: str) : void
