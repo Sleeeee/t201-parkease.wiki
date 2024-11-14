@@ -3,6 +3,6 @@
 ### add_spot(spot: dict[str: int])
 ### remove_spot(spot: dict[str: int])
 
-## PremiumCar - [source](https://github.com/Sleeeee/t201-parkease/blob/main/src/models.py)
-### unsubscribe()
-### book()
+## ParkingController
+### new_entry(floor_number: int, row_number: int, spot_number: int) : str
+### new_exit(floor_number: int, row_number: int, spot_number: int) : str
