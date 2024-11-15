@@ -1,6 +1,6 @@
 ## ParkingController - [source](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/parking_controller.py)
 
-### def check_spot_status(spot_id: int) -> tuple:
+### 1. def check_spot_status(spot_id: int) -> tuple:
 
     Vérifie l'état d'une place de parking spécifique.
 
@@ -25,7 +25,7 @@
             * si la connexion à la base échoue
             * si la requête SQL échoue
 
-### def create_new_spot(floor_number: int, row_number: int, spot_number: int) -> str:
+### 2. def create_new_spot(floor_number: int, row_number: int, spot_number: int) -> str:
 
     Crée une nouvelle place de parking.
 
@@ -56,7 +56,7 @@
             * si l'insertion en base échoue
             * si la connexion est perdue
 
-### def delete_spot(floor_number: int, row_number: int, spot_number: int) -> str:
+### 3. def delete_spot(floor_number: int, row_number: int, spot_number: int) -> str:
 
     Supprime une place de parking.
 
@@ -88,7 +88,7 @@
             * si la suppression en base échoue
             * si la connexion est perdue
 
-### def reserve_spot(spot_id: int, registration_plate: str) -> None:
+### 4. def reserve_spot(spot_id: int, registration_plate: str) -> None:
 
     Réserve une place de parking pour un véhicule.
 
@@ -125,7 +125,7 @@
             * si la mise à jour en base échoue
             * si la connexion est perdue
 
-### def cancel_reservation(spot_id: int, registration_plate: str) -> None:
+### 5. def cancel_reservation(spot_id: int, registration_plate: str) -> None:
 
     Annule la réservation d'une place de parking.
 
