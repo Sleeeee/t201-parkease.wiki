@@ -13,5 +13,7 @@ Cependant, nous avons observé que le travail n'était pas très équitablement 
 
 ## Respect des échéances
 
+Au cours du projet, nous avons réalisé l'importance cruciale de respecter les échéances pour maintenir une progression cohérente. Initialement, certaines tâches ont pris plus de temps que prévu, ce qui a mis en lumière la nécessité d'une meilleure planification. En accord avec le principe d'amélioration continue de l'Agilité, nous avons su diagnostiquer nos pratiques et ajuster notre organisation. Désormais, nous nous fixons des objectifs clairs avec des délais réalistes et nous effectuons des suivis réguliers pour rester sur la bonne voie. Cette démarche nous permet non seulement d'avancer efficacement dans le projet, mais aussi de développer des compétences précieuses pour notre vie étudiante et notre future carrière professionnelle.
+
 ## Qualité technique du code
 Pour nous, un code clair, structuré et de qualité, produit dès le début, est important et nous mettons tout en oeuvre pour conserver cette qualité de code durant l'intégralité du projet. Cependant, une fois le code écrit, il est possible que certaines imprécisions aient été laissées de côté. Il serait donc bénéfique de faire une révision du code, afin d'identifier d'éventuelles erreurs ou possibilités d'optimisation et d'effectuer les changements nécessaires. 
