@@ -168,6 +168,8 @@ Depuis le début du projet, les retours du client ont été écoutés attentivem
 - Le refactoring du mot `Subscriber` vers `Premium` pour ne pas apporter de confusion avec le pattern publish-subscribe
 - Quelques modifications au niveau du [diagramme de classes UML](https://github.com/Sleeeee/t201-parkease/wiki/Diagramme-de-classes-UML)
 
+Des descriptions plus précises sont disponibles sur les pages wiki correspondantes.
+
 ### INTEG-2 - Base de données
 Le logiciel interagit avec une base de données `SQLite` nous permettant une approche de gestion du parking plus efficace et structurée. Cette implémentation trouve sa justification dans la volonté du client de disposer d'un programme rapide et disposant d'un potentiel d'adaptation à grande échelle. Le code faisant appel à la base de données est situé exclusivement dans le fichier [controllers/database_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/database_controller.py).
 
