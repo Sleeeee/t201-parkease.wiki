@@ -158,6 +158,37 @@ class SidebarFrame(ttk.Frame):
 Ici, la fonction lambda permet de désigner les paramètres correspondants de la méthode `switch_mainframe()` ([interface/gui.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/interface/gui.py)), ayant pour fonction d'adapter la zone de travail à l'onglet désiré.
 
 ### AGILE-2 - User Stories
+Les fonctionnalités ci-dessus sont bien exprimées sous le format de User Stories. Cela nous permet notamment de nous mettre à la place de l'utilisateur afin de prendre des décisions plus pertinentes en début de sprint.
+
+Les fonctionnalités du [cahier des charges](https://github.com/Sleeeee/t201-parkease/wiki/Cahier-des-charges) ont également été traduites en User Stories.
 
 ### AGILE-4 - Intégration des remarques du client
+Depuis le début du projet, les retours du client ont été écoutés attentivement et des rectifications ont été appliquées au projet, notamment : 
+- Une description plus complète du MVP dans le [cahier des charges](https://github.com/Sleeeee/t201-parkease/wiki/Cahier-des-charges)
+- Le refactoring du mot `Subscriber` vers `Premium` pour ne pas apporter de confusion avec le pattern publish-subscribe
+- Quelques modifications au niveau du [diagramme de classes UML](https://github.com/Sleeeee/t201-parkease/wiki/Diagramme-de-classes-UML)
+
 ### INTEG-2 - Base de données
+Le logiciel interagit avec une base de données `SQLite` nous permettant une approche de gestion du parking plus efficace et structurée. Cette implémentation trouve sa justification dans la volonté du client de disposer d'un programme rapide et disposant d'un potentiel d'adaptation à grande échelle. Le code faisant appel à la base de données est situé exclusivement dans le fichier [controllers/database_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/database_controller.py).
+
+La base de données est structurée de manière simple et comporte peu de tables. En voici les caractéristiques : 
+- ParkingSpots
+    * id INTEGER PRIMARY KEY
+    * spot_number INTEGER NOT NULL
+    * row_number INTEGER NOT NULL
+    * floor_number INTEGER NOT NULL
+- ParkingUsage
+    * id INTEGER PRIMARY KEY
+    * spot_id INTEGER NOT NULL
+    * registration_plate VARCHAR(10) NOT NULL
+    * entry_time TIMESTAMP
+    * exit_time TIMESTAMP
+    * FOREIGN KEY(spot_id) REFERENCES ParkingSpots(id)
+- Payments
+    * usage_id INTEGER PRIMARY KEY
+    * registration_plate VARCHAR(10) NOT NULL
+    * amount DECIMAL(5, 2) NOT NULL
+    * FOREIGN KEY(usage_id) REFERENCES ParkingUsage(id)
+- PremiumCars
+    * premium_id INTEGER PRIMARY KEY
+    * registration_plate VARCHAR(20) UNIQUE
