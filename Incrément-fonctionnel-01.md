@@ -158,7 +158,7 @@ class SidebarFrame(ttk.Frame):
 Ici, la fonction lambda permet de désigner les paramètres correspondants de la méthode `switch_mainframe()` ([interface/gui.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/interface/gui.py)), ayant pour fonction d'adapter la zone de travail à l'onglet désiré.
 
 ### AGILE-2 - User Stories
-Les fonctionnalités ci-dessus sont bien exprimées sous le format de User Stories. Cela nous permet notamment de nous mettre à la place de l'utilisateur afin de prendre des décisions plus pertinentes en début de sprint.
+Les fonctionnalités implémentées dans cette itération sont bien exprimées sous le format de User Stories. Cela nous permet notamment de nous mettre à la place de l'utilisateur afin de prendre des décisions plus pertinentes en début de sprint.
 
 Les fonctionnalités du [cahier des charges](https://github.com/Sleeeee/t201-parkease/wiki/Cahier-des-charges) ont également été traduites en User Stories.
 
