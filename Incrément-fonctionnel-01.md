@@ -1,5 +1,35 @@
+## User Stories
 Cet incrément reprend l'ensemble des fonctionnalités implémentées lors du sprint de la semaine du 25/11/2024 a été mis en ligne le `TBD`. Le commit correspondant est le `TBD`.
-## User Stories et fonctionnalités
+
+Chaque fonctionnalité ajoutée par cette itération a été rédigée du point de vue d'un utilisateur sous forme de User Stories, comme le veulent les pratiques Agile. Pour chacune d'entre elles, les modifications apportées sont spécifiées.
+
+### Abonnements
+**En tant que gérant, je veux pouvoir ajouter et supprimer simplement des abonnés afin d'assurer les avantages abonnés de manière plus fiable**
+
+**En tant qu'employé, je veux pouvoir consulter une liste des abonnés afin de valider si une personne dispose effectivement des privilèges abonnés**
+
+- Une table `PremiumCars` a été ajoutée à la base de données lors de son initialisation, et des méthodes permettant une gestion de base sont présentes dans le fichier [controllers/database_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/database_controller.py)
+- Le fichier [controllers/parking_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/parking_controller.py) dispose des méthodes pour créer des objets `PremiumCar` ou `StandardCar` et d'appliquer le tarif correspondant à la sortie du véhicule
+- L'interface possède une liste permettant de consulter les membres abonnés, ainsi qu'un formulaire pour ajouter/supprimer des membres de cette liste
+
+### Synchronisation de l'interface
+**En tant que gérant/employé, je veux un aperçu global de l'état actuel du parking afin de pouvoir adapter mes directives aux clients.**
+
+Dans le MVP, l'interface ne s'actualisait pas après avoir effectué une action, et il fallait changer d'onglet avant de revenir sur l'onglet Parking pour observer les modifications. Voici un résumé du processus de l'ajout de cette fonctionnalité : 
+- [interface/frames.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/interface/frames.py) : ajout de la réévaluation de l'objet `ParkingLot` à chaque envoi de formulaire
+- [controllers/parking_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/parking_controller.py) : modification du comportement en adéquation avec la classe `ParkingLot`
+- [models.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/models.py) : implémentation des méthodes de suppression de spots, permettant de libérer les ensembles qui deviennent vides après suppression (et ne plus les afficher)
+
+### Notifications
+
+### Ajustements graphiques
+- Logo
+- Titre dynamique
+
+### Refactoring du mot Subscriber
+
+### Clarté du code
+
 ## Acquis d'apprentissage visés
 ### PY1.2-OO - Orienté objet
 Le fichier [models.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/models.py) reprend les classes permettant de modéliser un parking. Cette implémentation démontre une bonne utilisation des principes du paradigme orienté objet.
