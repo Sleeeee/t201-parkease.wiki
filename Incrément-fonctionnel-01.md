@@ -21,14 +21,25 @@ Dans le MVP, l'interface ne s'actualisait pas après avoir effectué une action,
 - [models.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/models.py) : implémentation des méthodes de suppression de spots, permettant de libérer les ensembles qui deviennent vides après suppression (et ne plus les afficher)
 
 ### Notifications
+**En tant que gérant/employé, je veux disposer de mécanismes de vérification et de gestion d'historique afin de pouvoir minimiser l'impact causé par une potentielle erreur humaine.**
+
+À chaque envoi de formulaire (entrée / sortie / nouvelle place / suppression de place), un message de confirmation s'affiche dans le haut de l'écran. Les erreurs causées par des formulaires interdits sont également affichées à cet endroit, plutôt qu'imprimées dans le terminal (MVP). Voici les modifications correspondantes : 
+- [interface/frames.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/interface/frames.py) : modification du comportement des méthodes d'envoi de formulaire
+- [controllers/parking_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/parking_controller.py) : modification des valeurs de retour des méthodes correspondantes, elles retournent désormais un message de confirmation plutôt qu'une chaine vide si l'action s'effectue correctement
 
 ### Ajustements graphiques
-- Logo
-- Titre dynamique
+**En tant qu'utilisateur, je veux une interface simple, ergonomique et lisible afin de maximiser ma productivité en utilisant le logiciel.**
 
-### Refactoring du mot Subscriber
+Depuis le MVP qui comportait déjà une interface graphique rudimentaire, nous avons ajouté un logo, ainsi qu'un titre dynamique adapté à l'onglet de la zone de travail. Les fichiers suivant ont été modifiés : 
+- [interface/gui.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/interface/gui.py) : modification de la méthode `switch_mainframe()` qui place maintenant le titre sur l'interface
+- [interface/frames.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/interface/frames.py) : ajout du logo, modification des boutons pour indiquer le titre demandé à la méthode `switch_mainframe()`
 
 ### Clarté du code
+**En tant que client, je veux un logiciel propre, clair et performant afin d'optimiser le temps passé devant l'ordinateur et simplifier la maintenance du logiciel**
+
+Certaines modifications mineures ont été effectuées afin de maintenir un code stucturé et lisible : 
+- Beaucoup de spécifications ont été ajoutées/modifiées, certaines signatures de méthodes ont été adaptées
+- Le mot "subscriber" initialement adopté, a été refactoré au profit du mot "premium". Bien que cette modification était déjà effectuée, il restait encore quelques références au mot "subscriber"
 
 ## Acquis d'apprentissage visés
 ### PY1.2-OO - Orienté objet
