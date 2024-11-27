@@ -29,6 +29,13 @@ Un objet Payment est caractérisé par son montant, la date et heure à laquelle
 ### Controllers
 Les controllers sont la connexion entre l'interface graphique et la base de données. Ils donnent une meilleure structure au code, et permettent de faire des vérifications avant d'altérer la database. Ils emploient les autres classes et leurs méthodes afin d'assurer une lisibilité maximale de leurs fonctions.
 
+## Remarques du client
+Voici une transcription des retours de notre client : 
+- Le nom Subscriber est ambigü avec le pattern publish-subscribe et il serait judicieux de changer son nom. **DONE : refactoré en PremiumCar**
+- L'attribut HOURLY_RATE devrait plutôt être placé dans les classes enfants. **DONE**
+- Cardinalité incorrecte entre `ParkingSpot` et `Car`. **DONE : modifié en 1 : 0..1**
+- Trop peu de détail expliquant comment les différents acteurs agissent (méthodes). **DONE : ajout des classes `Controller` ainsi que leurs méthodes**
+
 ## Code MermaidJS
 ```
 classDiagram
