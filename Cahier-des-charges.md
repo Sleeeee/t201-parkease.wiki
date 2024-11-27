@@ -49,9 +49,9 @@ Priorité : Très haute
 
 Utilisateurs : Employés / Gérant (vérification en fin de journée)
 
-**En tant qu'employé, je veux savoir de manière exacte le montant à charger lorsqu'une voiture quitte le parking afin de m'éviter des calculs et donc des potentielles erreurs**
+**En tant qu'employé, je veux savoir de manière exacte le montant à charger lorsqu'une voiture quitte le parking afin de m'éviter des calculs et donc des potentielles erreurs.**
 
-**En tant que gérant, je veux pouvoir consulter les entrées d'argent de la journée afin de faciliter ma gestion des finances**
+**En tant que gérant, je veux pouvoir consulter les entrées d'argent de la journée afin de faciliter ma gestion des finances.**
 
 Un module de gestion des paiements permettant aux employés d’enregistrer les transactions liées aux stationnements de manière fiable, et ainsi d'éviter tout désagrément causé par une perte de ticket par exemple, mais également de pouvoir plus aisément visualiser les rentrées d'argent. Ce module a pour objectif que, lorsqu'un véhicule souhaite quitter le parking, le temps de séjour et le montant correspondant soient affichés.
 
@@ -63,7 +63,7 @@ Priorité : Très haute
 
 Utilisateurs : Employés
 
-**En tant qu'employé, je veux être notifié lorsqu'un étage est rempli, lorsque le parking est presque rempli, ... afin de faciliter ma prise de décisions**
+**En tant qu'employé, je veux être notifié lorsqu'un étage est rempli, lorsque le parking est presque rempli, ... afin de faciliter ma prise de décisions.**
 
 Le logiciel doit alerter les responsables lorsque le parking est presque plein. Ces notifications prennent la forme d'une bannière (de couleur variable selon l'importance de l'anomalie) visible sur l'interface, de manière à capter l'attention.
 > Chaque entrée ou sortie de voiture mettra à jour une barre de remplissage du parking
@@ -73,7 +73,7 @@ Priorité : Haute
 
 Utilisateurs : Gérant / Employés
 
-**En tant que gérant/employé, je veux disposer de mécanismes de vérification et de gestion d'historique afin de pouvoir minimiser l'impact causé par une potentielle erreur humaine**
+**En tant que gérant/employé, je veux disposer de mécanismes de vérification et de gestion d'historique afin de pouvoir minimiser l'impact causé par une potentielle erreur humaine.**
 
 Il est important de pouvoir visualiser un historique des commandes et l'employé ayant entré chaque commande, sous la forme d'un fichier de logs par exemple. De plus, une confirmation est demandé à l'utilisateur lors de chaque enregistrement (entrées/sorties/paiements).
 Ces mesures permettent d'ajouter un niveau de monitoring et de sécurité pour assurer la validité des données.
@@ -84,7 +84,7 @@ Priorité : Haute
 
 Utilisateurs : Gérant / Employés
 
-**En tant que gérant/employé, je veux pouvoir disposer de manière détaillée d'un historique d'occupation du parking afin d'être capable d'analyser les évènements antérieurs à posteriori**
+**En tant que gérant/employé, je veux pouvoir disposer de manière détaillée d'un historique d'occupation du parking afin d'être capable d'analyser les évènements antérieurs à posteriori.**
 
 Chaque véhicule doit être identifiable, avec possibilité de récupérer toutes les informations le concernant. Cela permettra de vérifier des erreurs de paiements, ou encore de tracer certains véhicules en cas d'incident remarquable.
 > Chaque véhicule est unique et caractérisé par sa plaque d'immatriculation
@@ -94,7 +94,7 @@ Priorité : Haute
 
 Utilisateurs : Gérant
 
-**En tant que gérant, je veux recevoir des rapports statistiques afin d'adapter la gestion du parking à moyen/long terme**
+**En tant que gérant, je veux recevoir des rapports statistiques afin d'adapter la gestion du parking à moyen/long terme.**
 
 Des statistiques du nombre de véhicules / de la somme d'argent perçue doivent être générées de manière quotidienne/mensuelle. Cela permettrait entre autre d'approfondir l'aperçu des heures de pointe, des périodes de haute/basse fréquentation, afin de pouvoir adapter au mieux la gestion du parking.
 > Le logiciel permet de générer des statistiques à partir des données stockées
@@ -104,9 +104,9 @@ Priorité : Moyenne
 
 Utilisateurs : Gérant (gestion des abonnés) / Employés (consultation)
 
-**En tant que gérant, je veux pouvoir ajouter et supprimer simplement des abonnés afin d'assurer les avantages abonnés de manière plus fiable**
+**En tant que gérant, je veux pouvoir ajouter et supprimer simplement des abonnés afin d'assurer les avantages abonnés de manière plus fiable.**
 
-**En tant qu'employé, je veux pouvoir consulter une liste des abonnés afin de valider si une personne dispose effectivement des privilèges abonnés**
+**En tant qu'employé, je veux pouvoir consulter une liste des abonnés afin de valider si une personne dispose effectivement des privilèges abonnés.**
 
 Le parking a un système d'abonnement, qui offre des avantages aux membres qui y souscrivent. Le logiciel doit stocker toutes les informations nécessaires pour pouvoir gérer ces abonnements, et ainsi annuler le fait de devoir consulter un registre, résultant en un gain de temps et de fiabilité. Le gérant dispose d'une interface permettant de modifier la liste des abonnés (une personne : une voiture).
 > Le gérant peut encoder un véhicule pour lui accorder/ôter le statut d'abonné
@@ -116,7 +116,7 @@ Priorité : Moyenne
 
 Utilisateurs : Employés
 
-**En tant qu'employé, je veux que le tarif abonné soit appliqué automatiquement afin de m'éviter des vérifications manuelles et donc de potentielles erreurs**
+**En tant qu'employé, je veux que le tarif abonné soit appliqué automatiquement afin de m'éviter des vérifications manuelles et donc de potentielles erreurs.**
 
 Lorsqu'une voiture sort du parking, le logiciel doit automatiquement se charger d'aller vérifier si la plaque encodée possède un abonnement, et appliquer une réduction de 20% si c'est le cas. Cette fonctionnalité a une optique de cohérence pour éviter que le programme ne fasse qu'une partie du travail et qu'il reste des manipulations manuelles.
 > Une réduction est automatiquement appliquée si la plaque d'immatriculation correspond à un abonné
@@ -126,7 +126,7 @@ Priorité : Moyenne
 
 Utilisateurs : Employés
 
-**En tant qu'employé, je veux pouvoir réserver manuellement une place pour un abonné et que celle-ci soit correctement indiquée afin d'assurer qu'une place réservée ne puisse pas être occupée par quelqu'un d'autre**
+**En tant qu'employé, je veux pouvoir réserver manuellement une place pour un abonné et que celle-ci soit correctement indiquée afin d'assurer qu'une place réservée ne puisse pas être occupée par quelqu'un d'autre.**
 
 Les employés doivent pouvoir réserver des places pour des abonnés à leur demande. Les places réservées sont distinguées des places occupées sur l'interface. Le fait de centraliser ces données permet d'éviter les erreurs de communication entre les différents acteurs de la gestion du parking.
 > Un employé peut reserver une place pour un client abonné afin qu'elle ne soit pas attribuée à un autre client
