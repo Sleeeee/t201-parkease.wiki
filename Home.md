@@ -1,4 +1,4 @@
-Bienvenue sur le wiki du projet de Développement informatique II - ParkEase, un logiciel de gestion de parking en local écrit en Python
+Bienvenue sur le wiki du projet de Développement informatique II - ParkEase, un logiciel de gestion de parking en local écrit en Python. Ce projet a non seulement pour objectif de former au développement d'un projet de plus grande échelle (que ce à quoi nous sommes habitués), mais également de travailler sur la cohésion et la productivité du travail en groupe, notamment par l'adoption de pratiques DevOps et Agile.
 ## Déroulement chronologique du projet
 1. Discussion avec le client, construction du [cahier des charges](https://github.com/Sleeeee/t201-parkease/wiki/Cahier-des-charges) - 18/10/2024
 2. Conception de la structure du projet avec le [diagramme de classes UML](https://github.com/Sleeeee/t201-parkease/wiki/Diagramme-de-classes-UML) - 25/10/2024
