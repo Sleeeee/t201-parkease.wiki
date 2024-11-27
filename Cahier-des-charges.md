@@ -185,4 +185,10 @@ Les abonnements, considérés comme une fonctionnalité de priorité moyenne, ne
 L'interface primitive du MVP est conçue pour être simpliste et intuitive, offrant une gestion efficace du parking avec une visibilité en temps réel sur les événements et l'occupation.
 
 ***
+## Remarques du client
+Voici une transcription des retours de notre client : 
+- Besoin de plus de détail sur le MVP. **DONE : description plus exhaustive ne prêtant pas à interprétation**
+- Exprimer les fonctionnalités selon les objectifs SMART. **DONE : chaque fonctionnalité dispose d'un récapitulatif SMART**
+
+## URL de la conversation avec le client
 Version actualisée du chatbot d'Antoine : https://chatgpt.com/share/670fd334-b824-8003-be09-198b6667f278
