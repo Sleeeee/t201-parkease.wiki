@@ -1,5 +1,4 @@
-Bienvenue sur le wiki du projet de Développement informatique II - ParkEase
-
+Bienvenue sur le wiki du projet de Développement informatique II - ParkEase, un logiciel de gestion de parking en local écrit en Python
 ## Déroulement chronologique du projet
 - Étape 1 : Discussion avec le client, construction du [cahier des charges](https://github.com/Sleeeee/t201-parkease/wiki/Cahier-des-charges)
 - Étape 2 : Conception de la structure du projet avec le [diagramme de classes UML](https://github.com/Sleeeee/t201-parkease/wiki/Diagramme-de-classes-UML)
