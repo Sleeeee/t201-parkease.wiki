@@ -27,6 +27,13 @@ Dans le MVP, l'interface ne s'actualisait pas après avoir effectué une action,
 - [interface/frames.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/interface/frames.py) : modification du comportement des méthodes d'envoi de formulaire
 - [controllers/parking_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/parking_controller.py) : modification des valeurs de retour des méthodes correspondantes, elles retournent désormais un message de confirmation plutôt qu'une chaine vide si l'action s'effectue correctement
 
+### Exécutable
+**En tant qu'utilisateur, je veux un programme ergonomique adapté aux personnes peu aisées avec l'informatique afin de minimiser le temps de formation nécessaire pour l'adoption du logiciel**
+
+Nous avons mis en place la création d'un exécutable afin de simplifier le processus d'utilisation du logiciel. Les modifications suivantes ont été mises en place : 
+- [setup.py](https://github.com/Sleeeee/t201-parkease/blob/main/setup.py) : Création du fichier employant la librairie `setuptools`
+- [main.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/main.py) : Modification du point d'entrée de l'application
+
 ### Ajustements graphiques
 **En tant qu'utilisateur, je veux une interface simple, ergonomique et lisible afin de maximiser ma productivité en utilisant le logiciel.**
 
@@ -198,6 +205,42 @@ class SidebarFrame(ttk.Frame):
 ```
 Ici, la fonction lambda permet de désigner les paramètres correspondants de la méthode `switch_mainframe()` ([interface/gui.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/interface/gui.py)), ayant pour fonction d'adapter la zone de travail à l'onglet désiré.
 
+### DEVOPS-4 - CI/CD
+Afin d'implémenter un workflow DevOps, et plus particulièrement le pipeline CI (Continuous Integration), nous avons tiré profit de GitHub Actions pour exécuter nos tests unitaires à chaque modification de la branche `main`. Les actions à réaliser sont spécifiées dans le fichier [.github/workflows/unittest.yml](https://github.com/Sleeeee/t201-parkease/blob/main/.github/workflows/unittests.yml) : 
+```yml
+name: Run unit tests
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: 3.12
+
+      - name: Install dependancies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run unit tests
+        run: |
+          python -m unittest discover -s unit_tests -p "test_*.py"
+```
+On peut observer ici que le fichier donne des instructions permettant d'initialiser un environnement conteneurisé, d'installer nos dépendances et de lancer tous les scripts du dossier `unit_tests` correspondant à la wildcard `test_*.py` (dans notre cas, tous les scripts).
+
+NB : Les tests unitaires n'ont pas encore été implémentés. Les scripts de test sont bien exécutés, mais les tests effectués sont triviaux et ne représentent pas une bonne validation du code mais plutôt une bonne implémentation de la pipeline (ex: `assertTrue(True)`).
+
 ### AGILE-2 - User Stories
 Les fonctionnalités implémentées dans cette itération sont bien exprimées sous le format de User Stories. Cela nous permet notamment de nous mettre à la place de l'utilisateur afin de prendre des décisions plus pertinentes en début de sprint.
 
@@ -235,3 +278,8 @@ La base de données est structurée de manière simple et comporte peu de tables
 - PremiumCars
     * premium_id INTEGER PRIMARY KEY
     * registration_plate VARCHAR(20) UNIQUE
+
+### PROD-1 - Déploiement / PROD-2 - Génération d'un exécutable
+L'utilisation de la librairie `setuptools` dans le fichier [setup.py](https://github.com/Sleeeee/t201-parkease/blob/main/setup.py) permet de déployer l'application en production et de disposer d'un exécutable. Le code contenu dans ce script définit le point d'entrée, c'est-à-dire la fonction appelée lors du lancement de l'exécutable : `"park-ease = main:main"`. Cela spécifie que lorsque l'on entre la commande `park-ease`, elle exécute la fonction `main()` du script `main.py`.
+
+Dans le répertoire local, il suffit d'activer le venv (dans notre cas, car le développement de l'application est toujours en cours), et d'exécuter la commande `pip install .`. L'option `-e` peut nous être utile, car elle permet de recompiler l'exécutable lors d'une modification du code source. Dorénavant, l'exécution du programme passera exclusivement par la commande `park-ease`.
