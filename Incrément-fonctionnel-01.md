@@ -1,5 +1,5 @@
 ## User Stories
-Cet incrément reprend l'ensemble des fonctionnalités implémentées lors du sprint de la semaine du 25/11/2024 a été mis en ligne le `TBD`. Le commit correspondant est le `TBD`.
+Cet incrément reprend l'ensemble des fonctionnalités implémentées lors du sprint de la semaine du 25/11/2024 a été mis en ligne le `28/11/2024`. Le commit correspondant est le [8f1800b](https://github.com/Sleeeee/t201-parkease/commit/8f1800bbefd1e80feba9b31db1bcc0dcffe9ab78).
 
 Chaque fonctionnalité ajoutée par cette itération a été rédigée du point de vue d'un utilisateur sous forme de User Stories, comme le veulent les pratiques Agile. Pour chacune d'entre elles, les modifications apportées sont spécifiées.
 
@@ -9,8 +9,11 @@ Chaque fonctionnalité ajoutée par cette itération a été rédigée du point 
 **En tant qu'employé, je veux pouvoir consulter une liste des abonnés afin de valider si une personne dispose effectivement des privilèges abonnés**
 
 - Une table `PremiumCars` a été ajoutée à la base de données lors de son initialisation, et des méthodes permettant une gestion de base sont présentes dans le fichier [controllers/database_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/database_controller.py)
-- Le fichier [controllers/parking_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/parking_controller.py) dispose des méthodes pour créer des objets `PremiumCar` ou `StandardCar` et d'appliquer le tarif correspondant à la sortie du véhicule
-- L'interface possède une liste permettant de consulter les membres abonnés, ainsi qu'un formulaire pour ajouter/supprimer des membres de cette liste
+- Le fichier [controllers/parking_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/parking_controller.py) dispose des méthodes pour créer des instances des classes `PremiumCar` ou `StandardCar` et d'appliquer le tarif correspondant à la sortie du véhicule.
+- Les méthodes de [controllers/premium_cars_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/premium_cars_controller.py) ont été implémentées pour relier [controllers/database_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/database_controller.py) et l'interface ainsi qu'effectuer des validations de données.
+- [interface/frames.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/interface/frames.py) possède une liste permettant de consulter les membres abonnés, ainsi qu'un formulaire pour ajouter/supprimer des membres de cette liste via les méthodes implémentées dans [controllers/premium_car_controller.py](https://github.com/Sleeeee/t201-parkease/blob/main/src/controllers/premium_cars_controller.py).
+
+NB : Pour l'instant, la fonctionnalité est à sa première itération, et nous avons remarqué qu'une souscription/résiliation d'abonnement peut créer des ambigüités si la manipulation a lieu lorsque la voiture concernée occupe un emplacement
 
 ### Synchronisation de l'interface
 **En tant que gérant/employé, je veux un aperçu global de l'état actuel du parking afin de pouvoir adapter mes directives aux clients.**
