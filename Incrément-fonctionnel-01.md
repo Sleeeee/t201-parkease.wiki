@@ -1,5 +1,5 @@
 ## User Stories
-Cet incrément reprend l'ensemble des fonctionnalités implémentées lors du sprint de la semaine du 25/11/2024 a été mis en ligne le `28/11/2024`. Le commit correspondant est le [8f1800b](https://github.com/Sleeeee/t201-parkease/commit/8f1800bbefd1e80feba9b31db1bcc0dcffe9ab78).
+Cet incrément reprend l'ensemble des fonctionnalités implémentées lors du sprint de la semaine du 25/11/2024 a été mis en ligne le 28/11/2024. Le commit correspondant est le [8f1800b](https://github.com/Sleeeee/t201-parkease/commit/8f1800bbefd1e80feba9b31db1bcc0dcffe9ab78).
 
 Chaque fonctionnalité ajoutée par cette itération a été rédigée du point de vue d'un utilisateur sous forme de User Stories, comme le veulent les pratiques Agile. Pour chacune d'entre elles, les modifications apportées sont spécifiées.
 
