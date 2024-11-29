@@ -10,4 +10,7 @@ Bienvenue sur le wiki du projet de Développement informatique II - ParkEase, un
 
 5. [Analyse réflexive sur le travail de groupe](https://github.com/Sleeeee/t201-parkease/wiki/Analyse-r%C3%A9flexive-sur-le-travail-de-groupe) visant à proposer des pistes d'amélioration pour les incréments ultérieurs - 22/11/2024
 6. Présentation de l'[Incrément fonctionnel 01](https://github.com/Sleeeee/t201-parkease/wiki/Incr%C3%A9ment-fonctionnel-01) - 28/11/2024
-7. Validation du projet grâce à des tests unitaires - TBD
+7. Validation du projet grâce à des tests unitaires - TBD : 
+    * [Arnaud](https://github.com/Sleeeee/t201-parkease/wiki/Sp%C3%A9cifications-des-m%C3%A9thodes-%E2%80%90-Arnaud)
+    * [Justin](https://github.com/Sleeeee/t201-parkease/wiki/Sp%C3%A9cifications-des-m%C3%A9thodes-%E2%80%90-Justin)
+    * [Noël](https://github.com/Sleeeee/t201-parkease/wiki/Validation-des-m%C3%A9thodes-%E2%80%90-No%C3%ABl)
