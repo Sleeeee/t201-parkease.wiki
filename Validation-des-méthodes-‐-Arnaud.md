@@ -1,1 +1,1 @@
-Hello world !
+Ici se trouvent les tests exécutés pour valider les méthodes spécifiées [ici](https://github.com/Sleeeee/t201-parkease/wiki/Validation-des-m%C3%A9thodes-%E2%80%90-Arnaud).
