@@ -1,0 +1,1 @@
+Ici se trouvent les tests exécutés pour valider les méthodes spécifiées [ici](https://github.com/Sleeeee/t201-parkease/wiki/Sp%C3%A9cifications-des-m%C3%A9thodes-%E2%80%90-No%C3%ABl).
