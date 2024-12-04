@@ -6,12 +6,12 @@
 ### add_spot(spot: dict[str: int])
 - PRE : Spot est un dictionnaire dont les clés sont "id", "spot_number", "row_number", "floor_number", chacune correspondant à un entier
 - POST : Si l'étage demandé n'existe pas, il est créé (à vide). Appelle ensuite la méthode add_spot() de l'objet ParkingFloor, qui va créer un ParkingRow si besoin. À terme, L'objet ParkingSpot est créé dans le ParkingRow correspondant
-- RAISES : KeyError si l'emplacement existe déjà / TypeError si spot n'est pas un dictionnaire ou ne correspond pas à la description indiquée
+- RAISES : ValueError si l'emplacement existe déjà / TypeError si spot n'est pas un dictionnaire ou ne correspond pas à la description indiquée
 
 ### remove_spot(spot: dict[str: int])
 - PRE : Spot est un dictionnaire dont les clés sont "id", "spot_number", "row_number", "floor_number", chacune correspondant à un entier
 - POST : Supprime l'emplacement spécifié. Supprime également la rangée/l'étage si vide après l'opération
-- RAISES : KeyError si l'emplacement n'existe pas / TypeError si spot n'est pas un dictionnaire ou ne correspond pas à la description indiquée
+- RAISES : ValueError si l'emplacement n'existe pas / TypeError si spot n'est pas un dictionnaire ou ne correspond pas à la description indiquée
 
 ## ParkingController
 ### new_entry(floor_number: int, row_number: int, spot_number: int, registration_plate: str) : str
