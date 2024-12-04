@@ -1,6 +1,6 @@
 ## ParkingLot (ParkingFloor et ParkingRow agissent selon la même logique) - [source](https://github.com/Sleeeee/t201-parkease/blob/main/src/models.py)
 ### \_\_init\_\_(self, lot_number: int)
-- PRE : lot_number est un entier
+- PRE : None
 - POST : l'objet ParkingLot possède un numéro d'identification et un dictionnaire vide contenant les étages (qui contiendront les rangées, qui elles contiendront les emplacements)
 - RAISES : ValueError si lot_number n'est pas strictement positif
 
