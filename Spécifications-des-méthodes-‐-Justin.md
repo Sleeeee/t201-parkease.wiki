@@ -2,6 +2,7 @@
 ### \_\_init\_\_(self, lot_number: int)
 - PRE : lot_number est un entier
 - POST : l'objet ParkingLot possède un numéro d'identification et un dictionnaire vide contenant les étages (qui contiendront les rangées, qui elles contiendront les emplacements)
+- RAISES : ValueError si lot_number n'est pas strictement positif
 
 ### add_spot(spot: dict[str: int])
 - PRE : Spot est un dictionnaire dont les clés sont "id", "spot_number", "row_number", "floor_number", chacune correspondant à un entier
