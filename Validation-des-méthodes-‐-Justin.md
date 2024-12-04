@@ -58,3 +58,10 @@ Voici les deux classes concernées :
 |                       | self.parking_lot.floors[-2].rows[4].spots[8].status = "free"                                                                          | -2, 4, 8, "DEF-456"    | "[Error] This spot is unoccupied or the registration plates don't match"                                                    | Unchanged                                                        |
 | new_exit_non_existing | self.parking_lot.floors = {}                                                                                                                      | 2, 3, 7, "ABC-123"     | "[Error] This spot does not exist : {e}"                                                                                          | Unchanged                                                        |
 |                       | self.parking_lot.floors[1].rows[1].spots = {<br>1: ParkingSpot(1, 1),<br>2: ParkingSpot(2, 2)}                                                   | 1, 1, 3, "XYZ-123"     | "[Error] This spot does not exist"                                                                                          | Unchanged                                                        |
+
+## Bilan des tests
+L'écriture des tests m'a permis de fortifier davantage l'implémentation des méthodes réalisée au préalable. Quelques exemples de modifications apportées : 
+- Ajout des vérifications des clés des dictionnaires (toutes les clés et uniquements les clés)
+- Ajout d'un booléen `update_db` définit comme `False` lors des tests pour éviter des appels à la base de données non désirés
+
+Lors de la conception des tests, j'ai analysé le code pour exécuter l'intégralité des lignes de code concernant les méthodes. Le coverage serait donc théoriquement de 100%. Cependant, certaines lignes affectant la base de données ont été volontairement écartées, car l'objectif de ces tests unitaires n'était pas de valider le fonctionnement de cette dernière. D'autres tests unitaires pourront donc être écrit à cet effet.
