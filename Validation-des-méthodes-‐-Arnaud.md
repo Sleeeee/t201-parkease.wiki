@@ -25,6 +25,19 @@ Ici se trouvent les tests exécutés pour valider les méthodes spécifiées [ic
 |                   |                              | `pay("prem", 5.0)`                  | `10.0`           | Pas de changement                                                                                                                              |
 |                   | `ParkingSpot(3, 3, "occupied")` | `pay("stand", 5.0)`             | `15.0`           | Pas de changement                                                                                                                              |
 
+## Feedback
+
+Grâce à ces tests, j'ai pu finir d'implémenter l'option de booking au niveau du booking et dans toutes les autres méthodes liées (pay, enter, init, etc...)
+Les tests unitaires nous ont été d'une grande aide pour patcher les oublis et autres tests inutiles.
+
+Au final, tous les tests sont ok 👍 
+
+![Capture d’écran 2024-12-06 180008](https://github.com/user-attachments/assets/2dcbaee8-301c-4df1-bde6-2d208678ff7c)
+
+et voici le taux de coverage (représentant les tests de tout le monde)
+
+![Capture d’écran 2024-12-06 175955](https://github.com/user-attachments/assets/34c40a63-9b1b-4065-8bb6-c538031ebbde)
+
 
 
 
