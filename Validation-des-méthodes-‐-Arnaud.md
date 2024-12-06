@@ -38,6 +38,8 @@ et voici le taux de coverage (représentant les tests de tout le monde)
 
 ![Capture d’écran 2024-12-06 175955](https://github.com/user-attachments/assets/34c40a63-9b1b-4065-8bb6-c538031ebbde)
 
+Evidemment, les tests des méthodes que j'ai spécifiées ont couvert à 100% les lignes de codes visées.
+
 
 
 
