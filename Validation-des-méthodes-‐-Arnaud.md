@@ -43,3 +43,7 @@ Evidemment, les tests des méthodes que j'ai spécifiées ont couvert à 100% le
 ### [Lien de la vidéo explicative](https://youtu.be/MwxE7_YOcP0)
 
 
+
+### Le tableau des données de test à été généré en partie avec **chatGpt**
+
+
